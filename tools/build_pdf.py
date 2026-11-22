@@ -171,6 +171,43 @@ img { display: block; max-width: 100%; }
 .coral { background: var(--coral); } .blue { background: var(--blue); } .yellow { background: var(--yellow); }
 .lilac { background: var(--lilac); } .mint { background: var(--mint); } .pink { background: var(--pink); }
 .p-stats li { background: rgba(255,255,255,.55); border: 1.5px solid var(--ink); }
+/* ---------- experience page ---------- */
+.egat { border: 2.5px solid var(--ink); border-radius: 6mm; padding: 7mm 7mm 6mm; box-shadow: 2.5mm 2.5mm 0 var(--ink); background: #fff; }
+.egat h3, .xcard h3 { font-size: 20pt; font-weight: 800; letter-spacing: -.035em; }
+.org { margin: 1mm 0 3mm !important; font-size: 9.5pt; color: var(--muted); }
+.egat p { margin: 0; font-size: 11pt; line-height: 1.6; }
+.nums { margin-top: 0 !important; }
+.nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-top: 5mm; }
+.nums div { background: var(--tint); border-radius: 3.5mm; padding: 4.5mm 4mm; }
+.nums b { display: block; font: 800 17pt/1.1 var(--display); letter-spacing: -.03em; white-space: nowrap; }
+.nums span { font-size: 7.8pt; }
+.flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5mm; }
+.step { position: relative; border: 1.8px solid var(--ink); border-radius: 3.5mm; padding: 3.5mm; min-height: 30mm; }
+.step b { display: block; font: 600 10pt var(--display); margin-bottom: 1mm; }
+.step span { font-size: 7.5pt; line-height: 1.35; display: block; }
+.step + .step::before { content: "→"; position: absolute; left: -4.6mm; top: 50%; transform: translateY(-50%); font: 800 11pt var(--display); }
+.step.tint { background: var(--tint); }
+.note { margin-top: 3.5mm !important; font-size: 7.5pt !important; color: var(--muted); font-style: italic; }
+.xrow { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.xcard { border: 2px solid var(--ink); border-radius: 5mm; padding: 5mm 5.5mm; box-shadow: 1.8mm 1.8mm 0 var(--ink); }
+.xcard:nth-child(1) { background: var(--mint); } .xcard:nth-child(2) { background: var(--pink); }
+.xcard h3 { font-size: 15pt; margin-top: 1.5mm; }
+.xcard p { margin: 0 0 2.5mm; font-size: 9pt; }
+.xcard .org { color: var(--ink); opacity: .75; }
+.xcard .job__when { color: var(--ink); }
+.awards--big { gap: 6mm; }
+.awards--big .award { padding: 6mm 6mm; min-height: 40mm; }
+.awards--big .award h3 { font-size: 15pt; margin: 1mm 0 2mm; }
+.awards--big .award p { font-size: 9.5pt; }
+.skills--big { padding: 7mm 8mm; gap: 7mm 10mm; }
+#experience, #awards { justify-content: flex-start; gap: 7mm; }
+.egat { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.xcard { min-height: 52mm; }
+.awards--big { flex: 1.3; grid-auto-rows: 1fr; }
+.awards--big .award { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.skills--big { flex: 1; align-content: center; }
+.skills--big h3 { font-size: 12pt; margin-bottom: 3mm; }
+.skills--big .tags span { font-size: 8.5pt; padding: 1mm 3.2mm; }
 """
 
 
@@ -189,7 +226,7 @@ def captions(p):
 def cover_page(total):
     toc = "".join(
         f'<a href="#{p["slug"]}"><i class="{p["color"]}">{i + 1}</i><span><strong>{e(p["title"])}</strong>'
-        f'<small>{e(p["year"])} · {e(p["kind"])}</small></span><em>p. {i + 3}</em></a>'
+        f'<small>{e(p["year"])} · {e(p["kind"])}</small></span><em>p. {i + 4}</em></a>'
         for i, p in enumerate(PROJECTS)
     )
     return f"""
@@ -229,7 +266,8 @@ def cover_page(total):
   <div>
     <p class="eyebrow" style="margin-bottom:2mm">Contents</p>
     <div class="toc">
-      <a href="#about"><i>★</i><span><strong>Experience, awards &amp; skills</strong><small>EGAT internship · publication · tools</small></span><em>p. 2</em></a>
+      <a href="#experience"><i>★</i><span><strong>Experience</strong><small>EGAT internship · Sports Club · CIS</small></span><em>p. 2</em></a>
+      <a href="#awards"><i>✦</i><span><strong>Publication, awards &amp; skills</strong><small>AJCC 2026 · hackathons · tools</small></span><em>p. 3</em></a>
       {toc}
     </div>
   </div>
@@ -237,24 +275,56 @@ def cover_page(total):
 </section>"""
 
 
-def about_page(total):
-    jobs = "".join(
-        f'<article class="job"><div class="job__when">{e(w)}</div><div><h3>{e(t)} <span>· {e(o)}</span></h3><p>{e(d)}</p>'
-        + (f'<div class="tags">{"".join(f"<span>{e(x)}</span>" for x in tags)}</div>' if tags else "")
-        + "</div></article>"
-        for w, t, o, d, tags in EXPERIENCE
+def experience_page(total):
+    w, t, o, d, tags = EXPERIENCE[0]
+    nums = "".join(f'<div><b>{v}</b><span>{k}</span></div>' for v, k in [
+        ("6 days", "forecast horizon"), ("30 min", "resolution"), ("5", "regions"), ("−1,527 → +17", "MW error at 8 PM, after the fix")])
+    steps = "".join(f'<div class="step {c}"><b>{h}</b><span>{x}</span></div>' for c, h, x in [
+        ("tint", "Load history", "30-min data, 5 regions"),
+        ("blue", "3 models", "XGBoost · LightGBM · LSTM"),
+        ("yellow", "Optuna", "tunes each model"),
+        ("coral", "Ensemble", "6-day forecast, 5 regions"),
+        ("mint", "Docker + cron", "daily run, backfill, watchdog"),
+    ])
+    others = "".join(
+        f'<div class="xcard"><span class="job__when">{e(w2)}</span><h3>{e(t2)}</h3><p class="org">{e(o2)}</p><p>{e(d2)}</p>'
+        + (f'<div class="tags">{"".join(f"<span>{e(x)}</span>" for x in tg)}</div>' if tg else "")
+        + "</div>"
+        for w2, t2, o2, d2, tg in EXPERIENCE[1:]
     )
+    return f"""
+<section class="page" id="experience">
+  <div><p class="eyebrow">Work &amp; activities</p><h2 class="h2" style="font-size:30pt;margin-top:1.5mm">Experience</h2></div>
+  <article class="egat">
+    <div>
+      <div class="meta"><span>{e(w)}</span><span>Internship</span></div>
+      <h3>{e(t)}</h3>
+      <p class="org">{e(o)}</p>
+      <p>{e(d)}</p>
+    </div>
+    <div class="nums">{nums}</div>
+    <div>
+    <p class="eyebrow" style="margin:0 0 2.5mm">How the forecast job works</p>
+    <div class="flow">{steps}</div>
+    <div class="tags" style="margin-top:4.5mm">{"".join(f"<span>{e(x)}</span>" for x in tags + ["XGBoost", "LightGBM", "LSTM", "cron"])}</div>
+    <p class="note">Concept only — EGAT's data, code and screens are confidential and not shown here.</p>
+    </div>
+  </article>
+  <div class="xrow">{others}</div>
+  {foot(2, total)}
+</section>"""
+
+
+def awards_page(total):
     awards = "".join(f'<div class="award {c}"><span>{y}</span><h3>{e(t)}</h3><p>{e(d)}</p></div>' for c, y, t, d in AWARDS)
     skills = "".join(f'<div><h3>{e(h)}</h3><div class="tags">{"".join(f"<span>{e(x)}</span>" for x in xs)}</div></div>' for h, xs in SKILLS)
     return f"""
-<section class="page" id="about">
-  <h2 class="h2">Experience</h2>
-  <div>{jobs}</div>
-  <h2 class="h2">Publication <em>&amp;</em> awards</h2>
-  <div class="awards">{awards}</div>
-  <h2 class="h2">Things I <em>use</em></h2>
-  <div class="skills">{skills}</div>
-  {foot(2, total)}
+<section class="page" id="awards">
+  <div><p class="eyebrow">Recognition</p><h2 class="h2" style="font-size:30pt;margin-top:1.5mm">Publication <em>&amp;</em> awards</h2></div>
+  <div class="awards awards--big">{awards}</div>
+  <div><p class="eyebrow">Tools</p><h2 class="h2" style="font-size:30pt;margin-top:1.5mm">Things I <em>use</em></h2></div>
+  <div class="skills skills--big">{skills}</div>
+  {foot(3, total)}
 </section>"""
 
 
@@ -286,7 +356,7 @@ def project_page(i, p, total):
   <div class="p-secs" style="grid-template-columns: repeat({len(p['sections'])}, 1fr)">{secs}</div>
   <div class="p-gal">{gal}</div>
   <div class="p-bottom"><div class="tags">{tags}</div><div class="links">{links}</div></div>
-  {foot(i + 3, total)}
+  {foot(i + 4, total)}
 </section>"""
 
 
@@ -295,8 +365,8 @@ def main():
         missing = [f for f in PICKS[p["slug"]] if not (ROOT / "assets/work" / p["slug"] / f).exists()]
         if missing:
             raise SystemExit(f"{p['slug']}: missing {missing}")
-    total = len(PROJECTS) + 2
-    pages = [cover_page(total), about_page(total)] + [project_page(i, p, total) for i, p in enumerate(PROJECTS)]
+    total = len(PROJECTS) + 3
+    pages = [cover_page(total), experience_page(total), awards_page(total)] + [project_page(i, p, total) for i, p in enumerate(PROJECTS)]
     html = f"""<!doctype html>
 <html lang="en">
 <head>

@@ -131,6 +131,43 @@ img { display: block; max-width: 100%; }
 .coral { background: var(--coral); } .blue { background: var(--blue); } .yellow { background: var(--yellow); }
 .lilac { background: var(--lilac); } .mint { background: var(--mint); } .pink { background: var(--pink); }
 .p-stats li { background: rgba(255,255,255,.55); border: 1.5px solid var(--ink); }
+/* ---------- experience page ---------- */
+.egat { border: 2.5px solid var(--ink); border-radius: 6mm; padding: 7mm 7mm 6mm; box-shadow: 2.5mm 2.5mm 0 var(--ink); background: #fff; }
+.egat h3, .xcard h3 { font-size: 20pt; font-weight: 800; letter-spacing: -.035em; }
+.org { margin: 1mm 0 3mm !important; font-size: 9.5pt; color: var(--muted); }
+.egat p { margin: 0; font-size: 11pt; line-height: 1.6; }
+.nums { margin-top: 0 !important; }
+.nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-top: 5mm; }
+.nums div { background: var(--tint); border-radius: 3.5mm; padding: 4.5mm 4mm; }
+.nums b { display: block; font: 800 17pt/1.1 var(--display); letter-spacing: -.03em; white-space: nowrap; }
+.nums span { font-size: 7.8pt; }
+.flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5mm; }
+.step { position: relative; border: 1.8px solid var(--ink); border-radius: 3.5mm; padding: 3.5mm; min-height: 30mm; }
+.step b { display: block; font: 600 10pt var(--display); margin-bottom: 1mm; }
+.step span { font-size: 7.5pt; line-height: 1.35; display: block; }
+.step + .step::before { content: "→"; position: absolute; left: -4.6mm; top: 50%; transform: translateY(-50%); font: 800 11pt var(--display); }
+.step.tint { background: var(--tint); }
+.note { margin-top: 3.5mm !important; font-size: 7.5pt !important; color: var(--muted); font-style: italic; }
+.xrow { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.xcard { border: 2px solid var(--ink); border-radius: 5mm; padding: 5mm 5.5mm; box-shadow: 1.8mm 1.8mm 0 var(--ink); }
+.xcard:nth-child(1) { background: var(--mint); } .xcard:nth-child(2) { background: var(--pink); }
+.xcard h3 { font-size: 15pt; margin-top: 1.5mm; }
+.xcard p { margin: 0 0 2.5mm; font-size: 9pt; }
+.xcard .org { color: var(--ink); opacity: .75; }
+.xcard .job__when { color: var(--ink); }
+.awards--big { gap: 6mm; }
+.awards--big .award { padding: 6mm 6mm; min-height: 40mm; }
+.awards--big .award h3 { font-size: 15pt; margin: 1mm 0 2mm; }
+.awards--big .award p { font-size: 9.5pt; }
+.skills--big { padding: 7mm 8mm; gap: 7mm 10mm; }
+#experience, #awards { justify-content: flex-start; gap: 7mm; }
+.egat { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.xcard { min-height: 52mm; }
+.awards--big { flex: 1.3; grid-auto-rows: 1fr; }
+.awards--big .award { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.skills--big { flex: 1; align-content: center; }
+.skills--big h3 { font-size: 12pt; margin-bottom: 3mm; }
+.skills--big .tags span { font-size: 8.5pt; padding: 1mm 3.2mm; }
 </style>
 </head>
 <body>
@@ -171,20 +208,39 @@ img { display: block; max-width: 100%; }
   <div>
     <p class="eyebrow" style="margin-bottom:2mm">Contents</p>
     <div class="toc">
-      <a href="#about"><i>★</i><span><strong>Experience, awards &amp; skills</strong><small>EGAT internship · publication · tools</small></span><em>p. 2</em></a>
-      <a href="#ncds"><i class="coral">1</i><span><strong>NCDs Care Connect</strong><small>2025–2026 · Senior project</small></span><em>p. 3</em></a><a href="#dropout"><i class="blue">2</i><span><strong>Student Dropout Prediction</strong><small>2025 · Team of 4 · Published</small></span><em>p. 4</em></a><a href="#next-stop"><i class="yellow">3</i><span><strong>Next Stop</strong><small>2026 · Individual</small></span><em>p. 5</em></a><a href="#one-tu"><i class="lilac">4</i><span><strong>ONE DATA for ONE TU</strong><small>2024 · University project</small></span><em>p. 6</em></a><a href="#million-hair"><i class="lilac">5</i><span><strong>Million Hair Studio</strong><small>2026 · DX course project · Team of 2</small></span><em>p. 7</em></a><a href="#thailexkg"><i class="mint">6</i><span><strong>ThaiLexKG</strong><small>2026 · Hackathon · Top 10</small></span><em>p. 8</em></a><a href="#thai-asr"><i class="pink">7</i><span><strong>Thai Speech Recognition</strong><small>2026 · Course project · Kaggle</small></span><em>p. 9</em></a><a href="#olist"><i class="blue">8</i><span><strong>Olist Retail Dashboard</strong><small>2025 · Course project · Team of 4</small></span><em>p. 10</em></a>
+      <a href="#experience"><i>★</i><span><strong>Experience</strong><small>EGAT internship · Sports Club · CIS</small></span><em>p. 2</em></a>
+      <a href="#awards"><i>✦</i><span><strong>Publication, awards &amp; skills</strong><small>AJCC 2026 · hackathons · tools</small></span><em>p. 3</em></a>
+      <a href="#ncds"><i class="coral">1</i><span><strong>NCDs Care Connect</strong><small>2025–2026 · Senior project</small></span><em>p. 4</em></a><a href="#dropout"><i class="blue">2</i><span><strong>Student Dropout Prediction</strong><small>2025 · Team of 4 · Published</small></span><em>p. 5</em></a><a href="#next-stop"><i class="yellow">3</i><span><strong>Next Stop</strong><small>2026 · Individual</small></span><em>p. 6</em></a><a href="#one-tu"><i class="lilac">4</i><span><strong>ONE DATA for ONE TU</strong><small>2024 · University project</small></span><em>p. 7</em></a><a href="#million-hair"><i class="lilac">5</i><span><strong>Million Hair Studio</strong><small>2026 · DX course project · Team of 2</small></span><em>p. 8</em></a><a href="#thailexkg"><i class="mint">6</i><span><strong>ThaiLexKG</strong><small>2026 · Hackathon · Top 10</small></span><em>p. 9</em></a><a href="#thai-asr"><i class="pink">7</i><span><strong>Thai Speech Recognition</strong><small>2026 · Course project · Kaggle</small></span><em>p. 10</em></a><a href="#olist"><i class="blue">8</i><span><strong>Olist Retail Dashboard</strong><small>2025 · Course project · Team of 4</small></span><em>p. 11</em></a>
     </div>
   </div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>1 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>1 / 11</span></footer>
 </section>
-<section class="page" id="about">
-  <h2 class="h2">Experience</h2>
-  <div><article class="job"><div class="job__when">Jun – Aug 2026</div><div><h3>Data Science Intern <span>· EGAT, Power System Control Division</span></h3><p>Built an ensemble (XGBoost, LightGBM, LSTM) that forecasts electricity load 6 days ahead, every 30 minutes, for 5 regions, tuned with Optuna. Found a duplicated-data issue that skewed the 8 PM forecast by −1,527 MW; after the fix the error was +17 MW. Packaged it in Docker with cron, backfill and a watchdog so it runs 24/7.</p><div class="tags"><span>Time series</span><span>Optuna</span><span>Docker</span></div></div></article><article class="job"><div class="job__when">2024</div><div><h3>Data &amp; Business Analyst <span>· Sports Club</span></h3><p>Analysed 9 years of revenue and built Excel dashboards the club committee used for planning.</p><div class="tags"><span>Excel</span><span>Dashboards</span></div></div></article><article class="job"><div class="job__when">2024 – 2025</div><div><h3>PR Officer <span>· Student Committee, CIS</span></h3><p>Ran communications for faculty events.</p></div></article></div>
-  <h2 class="h2">Publication <em>&amp;</em> awards</h2>
-  <div class="awards"><div class="award blue"><span>2026</span><h3>Published paper</h3><p>Student dropout prediction — Asian Health, Science and Technology Reports 34(4), 4692.</p></div><div class="award coral"><span>2026</span><h3>AJCC 2026, Sapporo</h3><p>Presented the dropout prediction work.</p></div><div class="award yellow"><span>2026</span><h3>Top 10 · “เปิดคลังคำ พลิกคลังคิด” Hackathon</h3><p>ThaiLexKG with GraphRAG.</p></div><div class="award mint"><span>2025</span><h3>True CyberSafe × TrueMoney Hackathon</h3><p>Researcher &amp; UX/UI designer.</p></div></div>
-  <h2 class="h2">Things I <em>use</em></h2>
-  <div class="skills"><div><h3>Data &amp; ML</h3><div class="tags"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>LSTM</span><span>Optuna</span></div></div><div><h3>LLM &amp; apps</h3><div class="tags"><span>RAG</span><span>Typhoon</span><span>Gemini</span><span>Flask</span><span>LINE Messaging API</span></div></div><div><h3>Data stores &amp; infra</h3><div class="tags"><span>SQL</span><span>SQLite</span><span>Neo4j</span><span>Docker</span><span>Nginx</span><span>cron</span></div></div><div><h3>Viz &amp; design</h3><div class="tags"><span>Looker Studio</span><span>Excel</span><span>Leaflet</span><span>Figma</span></div></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>2 / 10</span></footer>
+<section class="page" id="experience">
+  <div><p class="eyebrow">Work &amp; activities</p><h2 class="h2" style="font-size:30pt;margin-top:1.5mm">Experience</h2></div>
+  <article class="egat">
+    <div>
+      <div class="meta"><span>Jun – Aug 2026</span><span>Internship</span></div>
+      <h3>Data Science Intern</h3>
+      <p class="org">EGAT, Power System Control Division</p>
+      <p>Built an ensemble (XGBoost, LightGBM, LSTM) that forecasts electricity load 6 days ahead, every 30 minutes, for 5 regions, tuned with Optuna. Found a duplicated-data issue that skewed the 8 PM forecast by −1,527 MW; after the fix the error was +17 MW. Packaged it in Docker with cron, backfill and a watchdog so it runs 24/7.</p>
+    </div>
+    <div class="nums"><div><b>6 days</b><span>forecast horizon</span></div><div><b>30 min</b><span>resolution</span></div><div><b>5</b><span>regions</span></div><div><b>−1,527 → +17</b><span>MW error at 8 PM, after the fix</span></div></div>
+    <div>
+    <p class="eyebrow" style="margin:0 0 2.5mm">How the forecast job works</p>
+    <div class="flow"><div class="step tint"><b>Load history</b><span>30-min data, 5 regions</span></div><div class="step blue"><b>3 models</b><span>XGBoost · LightGBM · LSTM</span></div><div class="step yellow"><b>Optuna</b><span>tunes each model</span></div><div class="step coral"><b>Ensemble</b><span>6-day forecast, 5 regions</span></div><div class="step mint"><b>Docker + cron</b><span>daily run, backfill, watchdog</span></div></div>
+    <div class="tags" style="margin-top:4.5mm"><span>Time series</span><span>Optuna</span><span>Docker</span><span>XGBoost</span><span>LightGBM</span><span>LSTM</span><span>cron</span></div>
+    <p class="note">Concept only — EGAT's data, code and screens are confidential and not shown here.</p>
+    </div>
+  </article>
+  <div class="xrow"><div class="xcard"><span class="job__when">2024</span><h3>Data &amp; Business Analyst</h3><p class="org">Sports Club</p><p>Analysed 9 years of revenue and built Excel dashboards the club committee used for planning.</p><div class="tags"><span>Excel</span><span>Dashboards</span></div></div><div class="xcard"><span class="job__when">2024 – 2025</span><h3>PR Officer</h3><p class="org">Student Committee, CIS</p><p>Ran communications for faculty events.</p></div></div>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>2 / 11</span></footer>
+</section>
+<section class="page" id="awards">
+  <div><p class="eyebrow">Recognition</p><h2 class="h2" style="font-size:30pt;margin-top:1.5mm">Publication <em>&amp;</em> awards</h2></div>
+  <div class="awards awards--big"><div class="award blue"><span>2026</span><h3>Published paper</h3><p>Student dropout prediction — Asian Health, Science and Technology Reports 34(4), 4692.</p></div><div class="award coral"><span>2026</span><h3>AJCC 2026, Sapporo</h3><p>Presented the dropout prediction work.</p></div><div class="award yellow"><span>2026</span><h3>Top 10 · “เปิดคลังคำ พลิกคลังคิด” Hackathon</h3><p>ThaiLexKG with GraphRAG.</p></div><div class="award mint"><span>2025</span><h3>True CyberSafe × TrueMoney Hackathon</h3><p>Researcher &amp; UX/UI designer.</p></div></div>
+  <div><p class="eyebrow">Tools</p><h2 class="h2" style="font-size:30pt;margin-top:1.5mm">Things I <em>use</em></h2></div>
+  <div class="skills skills--big"><div><h3>Data &amp; ML</h3><div class="tags"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>LSTM</span><span>Optuna</span></div></div><div><h3>LLM &amp; apps</h3><div class="tags"><span>RAG</span><span>Typhoon</span><span>Gemini</span><span>Flask</span><span>LINE Messaging API</span></div></div><div><h3>Data stores &amp; infra</h3><div class="tags"><span>SQL</span><span>SQLite</span><span>Neo4j</span><span>Docker</span><span>Nginx</span><span>cron</span></div></div><div><h3>Viz &amp; design</h3><div class="tags"><span>Looker Studio</span><span>Excel</span><span>Leaflet</span><span>Figma</span></div></div></div>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>3 / 11</span></footer>
 </section>
 <section class="page" id="ncds">
   <header class="p-head coral">
@@ -198,7 +254,7 @@ img { display: block; max-width: 100%; }
   <div class="p-secs" style="grid-template-columns: repeat(3, 1fr)"><div><h2>Problem</h2><p>Many people get an annual check-up but can&#x27;t read their own lab results. “FBS 130 mg/dL” means nothing unless someone explains it, so early warning signs get ignored.</p></div><div><h2>What I built</h2><p>Users send a photo of their slip to a LINE OA. Typhoon OCR pulls out the values, a rule engine based on Thai clinical guidelines decides the risk level, and an LLM writes the explanation using only facts retrieved from a small medical knowledge base (BM25). I designed the architecture and wrote most of the backend and tests.</p></div><div><h2>Results</h2><p>OCR field accuracy went from 8.3% to 100% on 40 simulated slips. The rule engine matched all 47 test cases. All testing used simulated data — no real patient records.</p></div></div>
   <div class="p-gal"><figure><div class="shot"><img src="../assets/work/ncds/s-02.jpg" alt=""></div><figcaption>How the system works</figcaption></figure><figure><div class="shot"><img src="../assets/work/ncds/s-06.jpg" alt=""></div><figcaption>OCR example on a mock lab slip</figcaption></figure><figure><div class="shot"><img src="../assets/work/ncds/s-08.jpg" alt=""></div><figcaption>What the user sees</figcaption></figure><figure><div class="shot"><img src="../assets/work/ncds/s-09.jpg" alt=""></div><figcaption>Chatbot screens</figcaption></figure></div>
   <div class="p-bottom"><div class="tags"><span>Flask</span><span>SQLite</span><span>Typhoon OCR / LLM</span><span>RAG (BM25)</span><span>LINE Messaging API</span></div><div class="links"><a href="https://nongnapatlab.github.io/assets/work/ncds/ncds-care-connect-slides.pdf">Slides (PDF) ↗</a><a href="https://nongnapatlab.github.io/projects/ncds.html">All slides ↗</a></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>3 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>4 / 11</span></footer>
 </section>
 <section class="page" id="dropout">
   <header class="p-head blue">
@@ -212,7 +268,7 @@ img { display: block; max-width: 100%; }
   <div class="p-secs" style="grid-template-columns: repeat(3, 1fr)"><div><h2>Problem</h2><p>By the time a student is officially at risk, it&#x27;s often too late to help. Advisors need a signal earlier — ideally from data the university already has.</p></div><div><h2>What I did</h2><p>I led the team, planned the work, checked the modelling for leakage and mistakes, and designed the dashboard. Teammates built the models. We trained separate models by term (Term 1, 2, 3+) so the system only uses data available at that point.</p></div><div><h2>Results</h2><p>XGBoost reached F1 0.65–0.93 on the at-risk group depending on the term. The work was published in Asian Health, Science and Technology Reports 34(4), 4692 and presented at AJCC 2026. Names in the screenshots are mock data.</p></div></div>
   <div class="p-gal"><figure><div class="shot"><img src="../assets/work/dropout/s-12.jpg" alt=""></div><figcaption>Modelling by term — no data leakage</figcaption></figure><figure><div class="shot"><img src="../assets/work/dropout/s-17.jpg" alt=""></div><figcaption>Model comparison</figcaption></figure><figure><div class="shot"><img src="../assets/work/dropout/s-20.jpg" alt=""></div><figcaption>Individual risk report</figcaption></figure><figure><div class="shot"><img src="../assets/work/dropout/s-23.jpg" alt=""></div><figcaption>Risk list (mock data)</figcaption></figure></div>
   <div class="p-bottom"><div class="tags"><span>XGBoost</span><span>Random Forest</span><span>Logistic Regression</span><span>FastAPI</span><span>Docker</span><span>UX/UI</span></div><div class="links"><a href="https://nongnapatlab.github.io/assets/work/dropout/dropout-prediction-slides.pdf">Slides (PDF) ↗</a><a href="https://nongnapatlab.github.io/projects/dropout.html">All slides ↗</a></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>4 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>5 / 11</span></footer>
 </section>
 <section class="page" id="next-stop">
   <header class="p-head yellow">
@@ -226,7 +282,7 @@ img { display: block; max-width: 100%; }
   <div class="p-secs" style="grid-template-columns: repeat(3, 1fr)"><div><h2>Problem</h2><p>Bangkok has many rail lines run by different operators. Most apps show a route, but not which exit to take, where a group should meet, or how far you can get in a set time.</p></div><div><h2>What I built</h2><p>I modelled stations, lines, exits and places as a graph in Neo4j, so questions like “shortest route with fewest transfers” or “a station fair for three people” become graph queries. The web app uses Leaflet for the map and Gemini for a chat that answers using the graph.</p></div><div><h2>Features</h2><p>Route search · group meeting point · reachable-in-X-minutes map · full network view · AI chat · Thai/English · mobile layout.</p></div></div>
   <div class="p-gal"><figure><div class="shot"><img src="../assets/work/next-stop/a-01.jpg" alt=""></div><figcaption>Route search</figcaption></figure><figure><div class="shot"><img src="../assets/work/next-stop/a-02.jpg" alt=""></div><figcaption>Meeting point for a group</figcaption></figure><figure><div class="shot"><img src="../assets/work/next-stop/a-03.jpg" alt=""></div><figcaption>Where can I go in 30 minutes?</figcaption></figure><figure><div class="shot"><img src="../assets/work/next-stop/a-05.jpg" alt=""></div><figcaption>AI chat</figcaption></figure></div>
   <div class="p-bottom"><div class="tags"><span>Neo4j</span><span>Cypher</span><span>Gemini</span><span>Leaflet</span><span>Docker</span><span>Nginx</span></div><div class="links"><a href="https://nextstop-ney.netlify.app">Live demo ↗</a><a href="https://nongnapatlab.github.io/assets/work/next-stop/next-stop-report.pdf">Graph report (PDF) ↗</a><a href="https://github.com/Nongnapatlab/next-stop-bkk">Code on GitHub ↗</a><a href="https://nongnapatlab.github.io/projects/next-stop.html">All slides ↗</a></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>5 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>6 / 11</span></footer>
 </section>
 <section class="page" id="one-tu">
   <header class="p-head lilac">
@@ -240,7 +296,7 @@ img { display: block; max-width: 100%; }
   <div class="p-secs" style="grid-template-columns: repeat(3, 1fr)"><div><h2>Problem</h2><p>University data sat in different offices and formats, so the same KPI could come out differently depending on who calculated it.</p></div><div><h2>What we did</h2><p>We gathered award and survey data, defined each KPI in a shared data dictionary, and built a Looker Studio dashboard with student, staff and academic views.</p></div><div><h2>Results</h2><p>10+ KPIs on one dashboard, covering 1,042 award records and 2,109 survey responses, plus a guide explaining how to read and filter each chart.</p></div></div>
   <div class="p-gal"><figure><div class="shot"><img src="../assets/work/one-tu/s-03.jpg" alt=""></div><figcaption>Landing page</figcaption></figure><figure><div class="shot"><img src="../assets/work/one-tu/s-04.jpg" alt=""></div><figcaption>Awards dashboard</figcaption></figure><figure><div class="shot"><img src="../assets/work/one-tu/s-05.jpg" alt=""></div><figcaption>Student satisfaction dashboard</figcaption></figure><figure><div class="shot"><img src="../assets/work/one-tu/s-09.jpg" alt=""></div><figcaption>KPI — student awards</figcaption></figure></div>
   <div class="p-bottom"><div class="tags"><span>Looker Studio</span><span>Dashboard design</span><span>Data dictionary</span></div><div class="links"><a href="https://nongnapatlab.github.io/assets/work/one-tu/one-tu-dashboard.pdf">Dashboard slides (PDF) ↗</a><a href="https://nongnapatlab.github.io/assets/work/one-tu/one-tu-user-guide.pdf">User guide &amp; KPI dictionary (PDF) ↗</a><a href="https://nongnapatlab.github.io/projects/one-tu.html">All slides ↗</a></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>6 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>7 / 11</span></footer>
 </section>
 <section class="page" id="million-hair">
   <header class="p-head lilac">
@@ -254,7 +310,7 @@ img { display: block; max-width: 100%; }
   <div class="p-secs" style="grid-template-columns: repeat(3, 1fr)"><div><h2>Problem</h2><p>The salon took bookings by chat and phone and wrote them in a notebook — no deposit, no reminders. About 10% of customers didn&#x27;t show up, and the admin spent around 8 minutes on each booking.</p></div><div><h2>What we built</h2><p>A LIFF app where customers pick a service, stylist and time, pay a deposit by PromptPay QR, and manage their own appointments. The back office shows each stylist&#x27;s schedule, checks slips, adds walk-ins and exports reports. Everything runs on Google Apps Script and Sheets, so there&#x27;s no server cost.</p></div><div><h2>Data part</h2><p>From 120 days of simulated bookings, the analytics tab estimates real service times and no-show risk, then suggests booking slot lengths and deposit sizes. Pressing “apply” updates the booking system right away.</p></div></div>
   <div class="p-gal"><figure><div class="shot"><img src="../assets/work/million-hair/s-09.jpg" alt=""></div><figcaption>Three layers, all free tools</figcaption></figure><figure><div class="shot"><img src="../assets/work/million-hair/s-11.jpg" alt=""></div><figcaption>Booking in 5 steps</figcaption></figure><figure><div class="shot"><img src="../assets/work/million-hair/s-14.jpg" alt=""></div><figcaption>Learning real service times from data</figcaption></figure><figure><div class="shot"><img src="../assets/work/million-hair/s-15.jpg" alt=""></div><figcaption>Deposit by customer risk</figcaption></figure></div>
   <div class="p-bottom"><div class="tags"><span>LINE LIFF</span><span>Google Apps Script</span><span>Google Sheets</span><span>Flex Message</span><span>PromptPay QR</span></div><div class="links"><a href="https://nongnapatlab.github.io/million-hair-queue/">Live demo ↗</a><a href="https://nongnapatlab.github.io/assets/work/million-hair/million-hair-case-study.pdf">Case study (PDF) ↗</a><a href="https://github.com/Nongnapatlab/million-hair-queue">Code on GitHub ↗</a><a href="https://nongnapatlab.github.io/projects/million-hair.html">All slides ↗</a></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>7 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>8 / 11</span></footer>
 </section>
 <section class="page" id="thailexkg">
   <header class="p-head mint">
@@ -268,7 +324,7 @@ img { display: block; max-width: 100%; }
   <div class="p-secs" style="grid-template-columns: repeat(3, 1fr)"><div><h2>Problem</h2><p>LEXITRON, Thai WordNet and Thai Wiktionary each hold part of the picture, in different formats. Vector RAG over raw text mixes up word senses and can&#x27;t show where an answer came from.</p></div><div><h2>Approach</h2><p>Harmonise the three sources, extract relations (synonyms, hypernyms, senses), and store them as a lexical graph. Answers are built by walking the graph, so each one cites the entries it used.</p></div><div><h2>Results</h2><p>On our ThaiLexQA benchmark: 95% source fidelity, 92% node &amp; edge coverage and 90% multi-hop QA accuracy, compared head-to-head with a vector-only RAG.</p></div></div>
   <div class="p-gal"><figure><div class="shot"><img src="../assets/work/thailexkg/s-04.jpg" alt=""></div><figcaption>Building the lexical graph</figcaption></figure><figure><div class="shot"><img src="../assets/work/thailexkg/s-05.jpg" alt=""></div><figcaption>End-to-end pipeline</figcaption></figure><figure><div class="shot"><img src="../assets/work/thailexkg/s-07.jpg" alt=""></div><figcaption>Multi-hop reasoning example</figcaption></figure><figure><div class="shot"><img src="../assets/work/thailexkg/s-10.jpg" alt=""></div><figcaption>ThaiLexQA results</figcaption></figure></div>
   <div class="p-bottom"><div class="tags"><span>Knowledge graph</span><span>GraphRAG</span><span>LLM</span><span>Thai NLP</span></div><div class="links"><a href="https://nongnapatlab.github.io/assets/work/thailexkg/thailexkg-slides.pdf">Pitch deck (PDF) ↗</a><a href="https://nongnapatlab.github.io/projects/thailexkg.html">All slides ↗</a></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>8 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>9 / 11</span></footer>
 </section>
 <section class="page" id="thai-asr">
   <header class="p-head pink">
@@ -282,7 +338,7 @@ img { display: block; max-width: 100%; }
   <div class="p-secs" style="grid-template-columns: repeat(3, 1fr)"><div><h2>Approach</h2><p>Started from the team baseline (Whisper large-v3, zero-shot) and went through its errors file by file. Switched to two models already tuned for Thai (Thonburian, Pathumma), tuned decoding, added rules for repeated phrases and numbers, then picked the shorter of the two transcripts.</p></div><div><h2>Rules I kept</h2><p>Every choice was made on the 240-file dev set only; the test set was only transcribed. No manual edits to outputs.</p></div><div><h2>What didn&#x27;t work</h2><p>Two rounds of LoRA fine-tuning made results worse, so I dropped them and wrote a fuzzy de-loop rule instead.</p></div></div>
   <div class="p-gal"><figure><div class="shot"><img src="../assets/work/thai-asr/s-02.jpg" alt=""></div><figcaption>Roadmap and scores at each step</figcaption></figure><figure><div class="shot"><img src="../assets/work/thai-asr/s-05.jpg" alt=""></div><figcaption>Pipeline</figcaption></figure><figure><div class="shot"><img src="../assets/work/thai-asr/s-07.jpg" alt=""></div><figcaption>What changed the score</figcaption></figure><figure><div class="shot"><img src="../assets/work/thai-asr/s-08.jpg" alt=""></div><figcaption>Results</figcaption></figure></div>
   <div class="p-bottom"><div class="tags"><span>Whisper</span><span>PyThaiNLP</span><span>LoRA</span><span>Ensembling</span></div><div class="links"><a href="https://nongnapatlab.github.io/assets/work/thai-asr/thai-asr-slides.pdf">Slides (PDF) ↗</a><a href="https://nongnapatlab.github.io/projects/thai-asr.html">All slides ↗</a></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>9 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>10 / 11</span></footer>
 </section>
 <section class="page" id="olist">
   <header class="p-head blue">
@@ -296,7 +352,7 @@ img { display: block; max-width: 100%; }
   <div class="p-secs" style="grid-template-columns: repeat(2, 1fr)"><div><h2>Goal</h2><p>Turn Olist&#x27;s raw tables into a dashboard a manager could use to see sales, find valuable customers, and spot cross-sell opportunities.</p></div><div><h2>Workflow</h2><p>Joined orders, items, customers, payments and reviews → cleaned in Python on Colab → built summary tables for RFM, cohorts and market basket → exported to Looker Studio.</p></div></div>
   <div class="p-gal"><figure><div class="shot"><img src="../assets/work/olist/s-07.jpg" alt=""></div><figcaption>Overview page</figcaption></figure><figure><div class="shot"><img src="../assets/work/olist/s-08.jpg" alt=""></div><figcaption>Monthly sales trend</figcaption></figure><figure><div class="shot"><img src="../assets/work/olist/s-12.jpg" alt=""></div><figcaption>RFM page</figcaption></figure><figure><div class="shot"><img src="../assets/work/olist/s-16.jpg" alt=""></div><figcaption>Revenue by RFM segment</figcaption></figure></div>
   <div class="p-bottom"><div class="tags"><span>Python</span><span>Colab</span><span>Looker Studio</span><span>RFM</span><span>Market basket</span></div><div class="links"><a href="https://nongnapatlab.github.io/assets/work/olist/olist-dashboard-slides.pdf">Slides (PDF) ↗</a><a href="https://nongnapatlab.github.io/projects/olist.html">All slides ↗</a></div></div>
-  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>10 / 10</span></footer>
+  <footer class="foot"><b>nongnapat<span>.</span></b><span>nongnapatlab.github.io</span><span>11 / 11</span></footer>
 </section>
 </body>
 </html>
