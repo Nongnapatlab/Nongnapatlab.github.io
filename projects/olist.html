@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olist Retail Dashboard · Nongnapat Sunontanam</title>
+  <meta name="description" content="A Looker Studio dashboard on the Olist Brazilian e-commerce dataset: sales trends, high-value customers (RFM), cohort retention and product pairs for cross-selling.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="is-ready page-project">
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo">nongnapat<span>.</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <a href="../index.html#work" class="p-back">← All work</a>
+      <div class="project__meta p-meta reveal"><span>2025</span><span>Course project · Team of 4</span></div>
+      <h1 class="p-title reveal">Olist Retail Dashboard</h1>
+      <p class="p-summary reveal">A Looker Studio dashboard on the Olist Brazilian e-commerce dataset: sales trends, high-value customers (RFM), cohort retention and product pairs for cross-selling.</p>
+      
+      <div class="p-links reveal"><a href="../assets/work/olist/olist-dashboard-slides.pdf" class="btn btn--dark magnetic" target="_blank" rel="noopener">Slides (PDF) ↗</a></div>
+    </section>
+
+    <figure class="p-cover p-cover--blue reveal">
+      <button class="zoom" data-src="../assets/work/olist/s-01.jpg" data-caption="Olist Retail Dashboard" aria-label="Enlarge cover image">
+        <img src="../assets/work/olist/s-01.jpg" alt="Olist Retail Dashboard cover" loading="eager">
+      </button>
+    </figure>
+
+    <section class="p-body">
+      <ul class="p-stats reveal"><li><b>4</b><span>dashboard pages</span></li><li><b>RFM</b><span>customer segments</span></li><li><b>Cohort</b><span>retention analysis</span></li></ul>
+      <div class="p-sections"><div class="p-section reveal"><h2>Goal</h2><p>Turn Olist&#x27;s raw tables into a dashboard a manager could use to see sales, find valuable customers, and spot cross-sell opportunities.</p></div><div class="p-section reveal"><h2>Workflow</h2><p>Joined orders, items, customers, payments and reviews → cleaned in Python on Colab → built summary tables for RFM, cohorts and market basket → exported to Looker Studio.</p></div></div>
+      <div class="tags p-tags reveal"><span>Python</span><span>Colab</span><span>Looker Studio</span><span>RFM</span><span>Market basket</span></div>
+    </section>
+
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Presentation</h2><span class="reveal">12 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-01.jpg" data-caption="Title" aria-label="Enlarge: Title"><img src="../assets/work/olist/s-01.jpg" alt="Title" loading="lazy"></button><span>Title</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-03.jpg" data-caption="Agenda" aria-label="Enlarge: Agenda"><img src="../assets/work/olist/s-03.jpg" alt="Agenda" loading="lazy"></button><span>Agenda</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-04.jpg" data-caption="Background and objectives" aria-label="Enlarge: Background and objectives"><img src="../assets/work/olist/s-04.jpg" alt="Background and objectives" loading="lazy"></button><span>Background and objectives</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-05.jpg" data-caption="Data and workflow" aria-label="Enlarge: Data and workflow"><img src="../assets/work/olist/s-05.jpg" alt="Data and workflow" loading="lazy"></button><span>Data and workflow</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-07.jpg" data-caption="Overview page" aria-label="Enlarge: Overview page"><img src="../assets/work/olist/s-07.jpg" alt="Overview page" loading="lazy"></button><span>Overview page</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-08.jpg" data-caption="Monthly sales trend" aria-label="Enlarge: Monthly sales trend"><img src="../assets/work/olist/s-08.jpg" alt="Monthly sales trend" loading="lazy"></button><span>Monthly sales trend</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-09.jpg" data-caption="Payment mix" aria-label="Enlarge: Payment mix"><img src="../assets/work/olist/s-09.jpg" alt="Payment mix" loading="lazy"></button><span>Payment mix</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-10.jpg" data-caption="Sales by state" aria-label="Enlarge: Sales by state"><img src="../assets/work/olist/s-10.jpg" alt="Sales by state" loading="lazy"></button><span>Sales by state</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-11.jpg" data-caption="Top categories and cities" aria-label="Enlarge: Top categories and cities"><img src="../assets/work/olist/s-11.jpg" alt="Top categories and cities" loading="lazy"></button><span>Top categories and cities</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-12.jpg" data-caption="RFM page" aria-label="Enlarge: RFM page"><img src="../assets/work/olist/s-12.jpg" alt="RFM page" loading="lazy"></button><span>RFM page</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-13.jpg" data-caption="Recency distribution" aria-label="Enlarge: Recency distribution"><img src="../assets/work/olist/s-13.jpg" alt="Recency distribution" loading="lazy"></button><span>Recency distribution</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/olist/s-16.jpg" data-caption="Revenue by RFM segment" aria-label="Enlarge: Revenue by RFM segment"><img src="../assets/work/olist/s-16.jpg" alt="Revenue by RFM segment" loading="lazy"></button><span>Revenue by RFM segment</span></li></ul></section>
+
+    <nav class="p-next" aria-label="Next project">
+      <a href="ncds.html" class="p-next__link magnetic">
+        <span>Next project</span>
+        <b>NCDs Care Connect →</b>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Nongnapat Sunontanam</span>
+    <a href="../index.html">Back to home ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

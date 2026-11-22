@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ThaiLexKG · Nongnapat Sunontanam</title>
+  <meta name="description" content="Joining three Thai dictionaries into one knowledge graph so an LLM can answer word-meaning questions with sources, using GraphRAG. Top 10 at the “เปิดคลังคำ พลิกคลังคิด” Hackathon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="is-ready page-project">
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo">nongnapat<span>.</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <a href="../index.html#work" class="p-back">← All work</a>
+      <div class="project__meta p-meta reveal"><span>2026</span><span>Hackathon · Top 10</span></div>
+      <h1 class="p-title reveal">ThaiLexKG</h1>
+      <p class="p-summary reveal">Joining three Thai dictionaries into one knowledge graph so an LLM can answer word-meaning questions with sources, using GraphRAG. Top 10 at the “เปิดคลังคำ พลิกคลังคิด” Hackathon.</p>
+      
+      <div class="p-links reveal"><a href="../assets/work/thailexkg/thailexkg-slides.pdf" class="btn btn--dark magnetic" target="_blank" rel="noopener">Pitch deck (PDF) ↗</a></div>
+    </section>
+
+    <figure class="p-cover p-cover--mint reveal">
+      <button class="zoom" data-src="../assets/work/thailexkg/s-01.jpg" data-caption="ThaiLexKG" aria-label="Enlarge cover image">
+        <img src="../assets/work/thailexkg/s-01.jpg" alt="ThaiLexKG cover" loading="eager">
+      </button>
+    </figure>
+
+    <section class="p-body">
+      <ul class="p-stats reveal"><li><b>95%</b><span>source fidelity</span></li><li><b>90%</b><span>multi-hop QA accuracy</span></li><li><b>92%</b><span>node &amp; edge coverage</span></li></ul>
+      <div class="p-sections"><div class="p-section reveal"><h2>Problem</h2><p>LEXITRON, Thai WordNet and Thai Wiktionary each hold part of the picture, in different formats. Vector RAG over raw text mixes up word senses and can&#x27;t show where an answer came from.</p></div><div class="p-section reveal"><h2>Approach</h2><p>Harmonise the three sources, extract relations (synonyms, hypernyms, senses), and store them as a lexical graph. Answers are built by walking the graph, so each one cites the entries it used.</p></div><div class="p-section reveal"><h2>Results</h2><p>On our ThaiLexQA benchmark: 95% source fidelity, 92% node &amp; edge coverage and 90% multi-hop QA accuracy, compared head-to-head with a vector-only RAG.</p></div></div>
+      <div class="tags p-tags reveal"><span>Knowledge graph</span><span>GraphRAG</span><span>LLM</span><span>Thai NLP</span></div>
+    </section>
+
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Pitch deck</h2><span class="reveal">11 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-01.jpg" data-caption="From single dictionaries to a language graph" aria-label="Enlarge: From single dictionaries to a language graph"><img src="../assets/work/thailexkg/s-01.jpg" alt="From single dictionaries to a language graph" loading="lazy"></button><span>From single dictionaries to a language graph</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-02.jpg" data-caption="Thai language data today" aria-label="Enlarge: Thai language data today"><img src="../assets/work/thailexkg/s-02.jpg" alt="Thai language data today" loading="lazy"></button><span>Thai language data today</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-03.jpg" data-caption="Why vector RAG struggles" aria-label="Enlarge: Why vector RAG struggles"><img src="../assets/work/thailexkg/s-03.jpg" alt="Why vector RAG struggles" loading="lazy"></button><span>Why vector RAG struggles</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-04.jpg" data-caption="Building the lexical graph" aria-label="Enlarge: Building the lexical graph"><img src="../assets/work/thailexkg/s-04.jpg" alt="Building the lexical graph" loading="lazy"></button><span>Building the lexical graph</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-05.jpg" data-caption="End-to-end pipeline" aria-label="Enlarge: End-to-end pipeline"><img src="../assets/work/thailexkg/s-05.jpg" alt="End-to-end pipeline" loading="lazy"></button><span>End-to-end pipeline</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-06.jpg" data-caption="Vector RAG vs GraphRAG" aria-label="Enlarge: Vector RAG vs GraphRAG"><img src="../assets/work/thailexkg/s-06.jpg" alt="Vector RAG vs GraphRAG" loading="lazy"></button><span>Vector RAG vs GraphRAG</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-07.jpg" data-caption="Multi-hop reasoning example" aria-label="Enlarge: Multi-hop reasoning example"><img src="../assets/work/thailexkg/s-07.jpg" alt="Multi-hop reasoning example" loading="lazy"></button><span>Multi-hop reasoning example</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-08.jpg" data-caption="Head-to-head demo" aria-label="Enlarge: Head-to-head demo"><img src="../assets/work/thailexkg/s-08.jpg" alt="Head-to-head demo" loading="lazy"></button><span>Head-to-head demo</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-09.jpg" data-caption="Answers grounded in references" aria-label="Enlarge: Answers grounded in references"><img src="../assets/work/thailexkg/s-09.jpg" alt="Answers grounded in references" loading="lazy"></button><span>Answers grounded in references</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-10.jpg" data-caption="ThaiLexQA results" aria-label="Enlarge: ThaiLexQA results"><img src="../assets/work/thailexkg/s-10.jpg" alt="ThaiLexQA results" loading="lazy"></button><span>ThaiLexQA results</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thailexkg/s-11.jpg" data-caption="Roadmap" aria-label="Enlarge: Roadmap"><img src="../assets/work/thailexkg/s-11.jpg" alt="Roadmap" loading="lazy"></button><span>Roadmap</span></li></ul></section>
+
+    <nav class="p-next" aria-label="Next project">
+      <a href="thai-asr.html" class="p-next__link magnetic">
+        <span>Next project</span>
+        <b>Thai Speech Recognition →</b>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Nongnapat Sunontanam</span>
+    <a href="../index.html">Back to home ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

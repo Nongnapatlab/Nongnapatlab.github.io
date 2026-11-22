@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thai Speech Recognition · Nongnapat Sunontanam</title>
+  <meta name="description" content="Transcribing Thai speech with two Thai-tuned Whisper models plus simple cleanup rules. Dev WER dropped from 25.88% to 9.99%.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="is-ready page-project">
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo">nongnapat<span>.</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <a href="../index.html#work" class="p-back">← All work</a>
+      <div class="project__meta p-meta reveal"><span>2026</span><span>Course project · Kaggle</span></div>
+      <h1 class="p-title reveal">Thai Speech Recognition</h1>
+      <p class="p-summary reveal">Transcribing Thai speech with two Thai-tuned Whisper models plus simple cleanup rules. Dev WER dropped from 25.88% to 9.99%.</p>
+      <p class="p-role reveal">Role — Individual</p>
+      <div class="p-links reveal"><a href="../assets/work/thai-asr/thai-asr-slides.pdf" class="btn btn--dark magnetic" target="_blank" rel="noopener">Slides (PDF) ↗</a></div>
+    </section>
+
+    <figure class="p-cover p-cover--pink reveal">
+      <button class="zoom" data-src="../assets/work/thai-asr/s-01.jpg" data-caption="Thai Speech Recognition" aria-label="Enlarge cover image">
+        <img src="../assets/work/thai-asr/s-01.jpg" alt="Thai Speech Recognition cover" loading="eager">
+      </button>
+    </figure>
+
+    <section class="p-body">
+      <ul class="p-stats reveal"><li><b>25.88 → 9.99</b><span>dev WER (%)</span></li><li><b>0.27 → 0.16</b><span>Kaggle public score</span></li><li><b>186/186</b><span>test files, reproducible</span></li></ul>
+      <div class="p-sections"><div class="p-section reveal"><h2>Approach</h2><p>Started from the team baseline (Whisper large-v3, zero-shot) and went through its errors file by file. Switched to two models already tuned for Thai (Thonburian, Pathumma), tuned decoding, added rules for repeated phrases and numbers, then picked the shorter of the two transcripts.</p></div><div class="p-section reveal"><h2>Rules I kept</h2><p>Every choice was made on the 240-file dev set only; the test set was only transcribed. No manual edits to outputs.</p></div><div class="p-section reveal"><h2>What didn&#x27;t work</h2><p>Two rounds of LoRA fine-tuning made results worse, so I dropped them and wrote a fuzzy de-loop rule instead.</p></div></div>
+      <div class="tags p-tags reveal"><span>Whisper</span><span>PyThaiNLP</span><span>LoRA</span><span>Ensembling</span></div>
+    </section>
+
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Presentation</h2><span class="reveal">10 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-01.jpg" data-caption="Title" aria-label="Enlarge: Title"><img src="../assets/work/thai-asr/s-01.jpg" alt="Title" loading="lazy"></button><span>Title</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-02.jpg" data-caption="Roadmap and scores at each step" aria-label="Enlarge: Roadmap and scores at each step"><img src="../assets/work/thai-asr/s-02.jpg" alt="Roadmap and scores at each step" loading="lazy"></button><span>Roadmap and scores at each step</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-03.jpg" data-caption="How Whisper works" aria-label="Enlarge: How Whisper works"><img src="../assets/work/thai-asr/s-03.jpg" alt="How Whisper works" loading="lazy"></button><span>How Whisper works</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-04.jpg" data-caption="My approach" aria-label="Enlarge: My approach"><img src="../assets/work/thai-asr/s-04.jpg" alt="My approach" loading="lazy"></button><span>My approach</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-05.jpg" data-caption="Pipeline" aria-label="Enlarge: Pipeline"><img src="../assets/work/thai-asr/s-05.jpg" alt="Pipeline" loading="lazy"></button><span>Pipeline</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-06.jpg" data-caption="Rules and ensemble" aria-label="Enlarge: Rules and ensemble"><img src="../assets/work/thai-asr/s-06.jpg" alt="Rules and ensemble" loading="lazy"></button><span>Rules and ensemble</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-07.jpg" data-caption="What changed the score" aria-label="Enlarge: What changed the score"><img src="../assets/work/thai-asr/s-07.jpg" alt="What changed the score" loading="lazy"></button><span>What changed the score</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-08.jpg" data-caption="Results" aria-label="Enlarge: Results"><img src="../assets/work/thai-asr/s-08.jpg" alt="Results" loading="lazy"></button><span>Results</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-09.jpg" data-caption="Error analysis" aria-label="Enlarge: Error analysis"><img src="../assets/work/thai-asr/s-09.jpg" alt="Error analysis" loading="lazy"></button><span>Error analysis</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/thai-asr/s-10.jpg" data-caption="What I learned" aria-label="Enlarge: What I learned"><img src="../assets/work/thai-asr/s-10.jpg" alt="What I learned" loading="lazy"></button><span>What I learned</span></li></ul></section>
+
+    <nav class="p-next" aria-label="Next project">
+      <a href="olist.html" class="p-next__link magnetic">
+        <span>Next project</span>
+        <b>Olist Retail Dashboard →</b>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Nongnapat Sunontanam</span>
+    <a href="../index.html">Back to home ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Million Hair Studio · Nongnapat Sunontanam</title>
+  <meta name="description" content="A LINE booking system for a hair salon: customers book in five steps inside LINE, and the shop gets a back office with stylist schedules, payment-slip checks and reports. The salon is fictional and the business numbers are case-study assumptions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="is-ready page-project">
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo">nongnapat<span>.</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <a href="../index.html#work" class="p-back">← All work</a>
+      <div class="project__meta p-meta reveal"><span>2026</span><span>DX course project · Team of 2</span></div>
+      <h1 class="p-title reveal">Million Hair Studio</h1>
+      <p class="p-summary reveal">A LINE booking system for a hair salon: customers book in five steps inside LINE, and the shop gets a back office with stylist schedules, payment-slip checks and reports. The salon is fictional and the business numbers are case-study assumptions.</p>
+      
+      <div class="p-links reveal"><a href="https://nongnapatlab.github.io/million-hair-queue/" class="btn btn--dark magnetic" target="_blank" rel="noopener">Live demo ↗</a><a href="../assets/work/million-hair/million-hair-case-study.pdf" class="btn btn--ghost magnetic" target="_blank" rel="noopener">Case study (PDF) ↗</a><a href="https://github.com/Nongnapatlab/million-hair-queue" class="btn btn--ghost magnetic" target="_blank" rel="noopener">Code on GitHub ↗</a></div>
+    </section>
+
+    <figure class="p-cover p-cover--lilac reveal">
+      <button class="zoom" data-src="../assets/work/million-hair/s-01.jpg" data-caption="Million Hair Studio" aria-label="Enlarge cover image">
+        <img src="../assets/work/million-hair/s-01.jpg" alt="Million Hair Studio cover" loading="eager">
+      </button>
+    </figure>
+
+    <section class="p-body">
+      <ul class="p-stats reveal"><li><b>24/7</b><span>self-service booking in LINE</span></li><li><b>5 steps</b><span>service → stylist → time → details → deposit</span></li><li><b>120 days</b><span>simulated data for the analytics tab</span></li></ul>
+      <div class="p-sections"><div class="p-section reveal"><h2>Problem</h2><p>The salon took bookings by chat and phone and wrote them in a notebook — no deposit, no reminders. About 10% of customers didn&#x27;t show up, and the admin spent around 8 minutes on each booking.</p></div><div class="p-section reveal"><h2>What we built</h2><p>A LIFF app where customers pick a service, stylist and time, pay a deposit by PromptPay QR, and manage their own appointments. The back office shows each stylist&#x27;s schedule, checks slips, adds walk-ins and exports reports. Everything runs on Google Apps Script and Sheets, so there&#x27;s no server cost.</p></div><div class="p-section reveal"><h2>Data part</h2><p>From 120 days of simulated bookings, the analytics tab estimates real service times and no-show risk, then suggests booking slot lengths and deposit sizes. Pressing “apply” updates the booking system right away.</p></div></div>
+      <div class="tags p-tags reveal"><span>LINE LIFF</span><span>Google Apps Script</span><span>Google Sheets</span><span>Flex Message</span><span>PromptPay QR</span></div>
+    </section>
+
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Case study</h2><span class="reveal">17 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-01.jpg" data-caption="Title" aria-label="Enlarge: Title"><img src="../assets/work/million-hair/s-01.jpg" alt="Title" loading="lazy"></button><span>Title</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-02.jpg" data-caption="The salon" aria-label="Enlarge: The salon"><img src="../assets/work/million-hair/s-02.jpg" alt="The salon" loading="lazy"></button><span>The salon</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-03.jpg" data-caption="How it worked before" aria-label="Enlarge: How it worked before"><img src="../assets/work/million-hair/s-03.jpg" alt="How it worked before" loading="lazy"></button><span>How it worked before</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-04.jpg" data-caption="Cost of no-shows" aria-label="Enlarge: Cost of no-shows"><img src="../assets/work/million-hair/s-04.jpg" alt="Cost of no-shows" loading="lazy"></button><span>Cost of no-shows</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-06.jpg" data-caption="Goals and KPIs" aria-label="Enlarge: Goals and KPIs"><img src="../assets/work/million-hair/s-06.jpg" alt="Goals and KPIs" loading="lazy"></button><span>Goals and KPIs</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-08.jpg" data-caption="From “Book now” to the shop report" aria-label="Enlarge: From “Book now” to the shop report"><img src="../assets/work/million-hair/s-08.jpg" alt="From “Book now” to the shop report" loading="lazy"></button><span>From “Book now” to the shop report</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-09.jpg" data-caption="Three layers, all free tools" aria-label="Enlarge: Three layers, all free tools"><img src="../assets/work/million-hair/s-09.jpg" alt="Three layers, all free tools" loading="lazy"></button><span>Three layers, all free tools</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-10.jpg" data-caption="How the pieces connect" aria-label="Enlarge: How the pieces connect"><img src="../assets/work/million-hair/s-10.jpg" alt="How the pieces connect" loading="lazy"></button><span>How the pieces connect</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-11.jpg" data-caption="Booking in 5 steps" aria-label="Enlarge: Booking in 5 steps"><img src="../assets/work/million-hair/s-11.jpg" alt="Booking in 5 steps" loading="lazy"></button><span>Booking in 5 steps</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-12.jpg" data-caption="Lookbook before booking" aria-label="Enlarge: Lookbook before booking"><img src="../assets/work/million-hair/s-12.jpg" alt="Lookbook before booking" loading="lazy"></button><span>Lookbook before booking</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-13.jpg" data-caption="New smart features" aria-label="Enlarge: New smart features"><img src="../assets/work/million-hair/s-13.jpg" alt="New smart features" loading="lazy"></button><span>New smart features</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-14.jpg" data-caption="Learning real service times from data" aria-label="Enlarge: Learning real service times from data"><img src="../assets/work/million-hair/s-14.jpg" alt="Learning real service times from data" loading="lazy"></button><span>Learning real service times from data</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-15.jpg" data-caption="Deposit by customer risk" aria-label="Enlarge: Deposit by customer risk"><img src="../assets/work/million-hair/s-15.jpg" alt="Deposit by customer risk" loading="lazy"></button><span>Deposit by customer risk</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-17.jpg" data-caption="Revenue and monthly cost" aria-label="Enlarge: Revenue and monthly cost"><img src="../assets/work/million-hair/s-17.jpg" alt="Revenue and monthly cost" loading="lazy"></button><span>Revenue and monthly cost</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-19.jpg" data-caption="Payback estimate" aria-label="Enlarge: Payback estimate"><img src="../assets/work/million-hair/s-19.jpg" alt="Payback estimate" loading="lazy"></button><span>Payback estimate</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-21.jpg" data-caption="Roadmap" aria-label="Enlarge: Roadmap"><img src="../assets/work/million-hair/s-21.jpg" alt="Roadmap" loading="lazy"></button><span>Roadmap</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/s-24.jpg" data-caption="Summary" aria-label="Enlarge: Summary"><img src="../assets/work/million-hair/s-24.jpg" alt="Summary" loading="lazy"></button><span>Summary</span></li></ul></section>
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Brand &amp; LINE</h2><span class="reveal">3 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/i-01.jpg" data-caption="Poster with “Book on LINE” QR" aria-label="Enlarge: Poster with “Book on LINE” QR"><img src="../assets/work/million-hair/i-01.jpg" alt="Poster with “Book on LINE” QR" loading="lazy"></button><span>Poster with “Book on LINE” QR</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/i-02.jpg" data-caption="LINE OA screens" aria-label="Enlarge: LINE OA screens"><img src="../assets/work/million-hair/i-02.jpg" alt="LINE OA screens" loading="lazy"></button><span>LINE OA screens</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/million-hair/i-03.jpg" data-caption="Rich menu" aria-label="Enlarge: Rich menu"><img src="../assets/work/million-hair/i-03.jpg" alt="Rich menu" loading="lazy"></button><span>Rich menu</span></li></ul></section>
+
+    <nav class="p-next" aria-label="Next project">
+      <a href="thailexkg.html" class="p-next__link magnetic">
+        <span>Next project</span>
+        <b>ThaiLexKG →</b>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Nongnapat Sunontanam</span>
+    <a href="../index.html">Back to home ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

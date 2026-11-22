@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Dropout Prediction · Nongnapat Sunontanam</title>
+  <meta name="description" content="An early-warning system that flags students at risk of dropping out, with separate views for students and teachers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="is-ready page-project">
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo">nongnapat<span>.</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <a href="../index.html#work" class="p-back">← All work</a>
+      <div class="project__meta p-meta reveal"><span>2025</span><span>Team of 4 · Published</span></div>
+      <h1 class="p-title reveal">Student Dropout Prediction</h1>
+      <p class="p-summary reveal">An early-warning system that flags students at risk of dropping out, with separate views for students and teachers.</p>
+      <p class="p-role reveal">Role — Project lead &amp; UX/UI</p>
+      <div class="p-links reveal"><a href="../assets/work/dropout/dropout-prediction-slides.pdf" class="btn btn--dark magnetic" target="_blank" rel="noopener">Slides (PDF) ↗</a></div>
+    </section>
+
+    <figure class="p-cover p-cover--blue reveal">
+      <button class="zoom" data-src="../assets/work/dropout/s-01.jpg" data-caption="Student Dropout Prediction" aria-label="Enlarge cover image">
+        <img src="../assets/work/dropout/s-01.jpg" alt="Student Dropout Prediction cover" loading="eager">
+      </button>
+    </figure>
+
+    <section class="p-body">
+      <ul class="p-stats reveal"><li><b>0.65–0.93</b><span>F1 on the at-risk group (XGBoost)</span></li><li><b>20,919</b><span>student records</span></li><li><b>AJCC 2026</b><span>presented in Sapporo</span></li></ul>
+      <div class="p-sections"><div class="p-section reveal"><h2>Problem</h2><p>By the time a student is officially at risk, it&#x27;s often too late to help. Advisors need a signal earlier — ideally from data the university already has.</p></div><div class="p-section reveal"><h2>What I did</h2><p>I led the team, planned the work, checked the modelling for leakage and mistakes, and designed the dashboard. Teammates built the models. We trained separate models by term (Term 1, 2, 3+) so the system only uses data available at that point.</p></div><div class="p-section reveal"><h2>Results</h2><p>XGBoost reached F1 0.65–0.93 on the at-risk group depending on the term. The work was published in Asian Health, Science and Technology Reports 34(4), 4692 and presented at AJCC 2026. Names in the screenshots are mock data.</p></div></div>
+      <div class="tags p-tags reveal"><span>XGBoost</span><span>Random Forest</span><span>Logistic Regression</span><span>FastAPI</span><span>Docker</span><span>UX/UI</span></div>
+    </section>
+
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Presentation</h2><span class="reveal">9 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-01.jpg" data-caption="Title" aria-label="Enlarge: Title"><img src="../assets/work/dropout/s-01.jpg" alt="Title" loading="lazy"></button><span>Title</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-03.jpg" data-caption="Pain points" aria-label="Enlarge: Pain points"><img src="../assets/work/dropout/s-03.jpg" alt="Pain points" loading="lazy"></button><span>Pain points</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-04.jpg" data-caption="Proposed solution" aria-label="Enlarge: Proposed solution"><img src="../assets/work/dropout/s-04.jpg" alt="Proposed solution" loading="lazy"></button><span>Proposed solution</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-06.jpg" data-caption="Workflow" aria-label="Enlarge: Workflow"><img src="../assets/work/dropout/s-06.jpg" alt="Workflow" loading="lazy"></button><span>Workflow</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-07.jpg" data-caption="Data source and overview" aria-label="Enlarge: Data source and overview"><img src="../assets/work/dropout/s-07.jpg" alt="Data source and overview" loading="lazy"></button><span>Data source and overview</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-10.jpg" data-caption="Models compared" aria-label="Enlarge: Models compared"><img src="../assets/work/dropout/s-10.jpg" alt="Models compared" loading="lazy"></button><span>Models compared</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-12.jpg" data-caption="Modelling by term — no data leakage" aria-label="Enlarge: Modelling by term — no data leakage"><img src="../assets/work/dropout/s-12.jpg" alt="Modelling by term — no data leakage" loading="lazy"></button><span>Modelling by term — no data leakage</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-13.jpg" data-caption="Feature engineering" aria-label="Enlarge: Feature engineering"><img src="../assets/work/dropout/s-13.jpg" alt="Feature engineering" loading="lazy"></button><span>Feature engineering</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-17.jpg" data-caption="Model comparison" aria-label="Enlarge: Model comparison"><img src="../assets/work/dropout/s-17.jpg" alt="Model comparison" loading="lazy"></button><span>Model comparison</span></li></ul></section>
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Dashboard &amp; API</h2><span class="reveal">7 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-19.jpg" data-caption="Student input form" aria-label="Enlarge: Student input form"><img src="../assets/work/dropout/s-19.jpg" alt="Student input form" loading="lazy"></button><span>Student input form</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-20.jpg" data-caption="Individual risk report" aria-label="Enlarge: Individual risk report"><img src="../assets/work/dropout/s-20.jpg" alt="Individual risk report" loading="lazy"></button><span>Individual risk report</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-22.jpg" data-caption="Teacher portal" aria-label="Enlarge: Teacher portal"><img src="../assets/work/dropout/s-22.jpg" alt="Teacher portal" loading="lazy"></button><span>Teacher portal</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-23.jpg" data-caption="Risk list (mock data)" aria-label="Enlarge: Risk list (mock data)"><img src="../assets/work/dropout/s-23.jpg" alt="Risk list (mock data)" loading="lazy"></button><span>Risk list (mock data)</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-24.jpg" data-caption="Student detail popup" aria-label="Enlarge: Student detail popup"><img src="../assets/work/dropout/s-24.jpg" alt="Student detail popup" loading="lazy"></button><span>Student detail popup</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-26.jpg" data-caption="FastAPI endpoints" aria-label="Enlarge: FastAPI endpoints"><img src="../assets/work/dropout/s-26.jpg" alt="FastAPI endpoints" loading="lazy"></button><span>FastAPI endpoints</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/dropout/s-27.jpg" data-caption="Running in Docker" aria-label="Enlarge: Running in Docker"><img src="../assets/work/dropout/s-27.jpg" alt="Running in Docker" loading="lazy"></button><span>Running in Docker</span></li></ul></section>
+
+    <nav class="p-next" aria-label="Next project">
+      <a href="next-stop.html" class="p-next__link magnetic">
+        <span>Next project</span>
+        <b>Next Stop →</b>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Nongnapat Sunontanam</span>
+    <a href="../index.html">Back to home ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

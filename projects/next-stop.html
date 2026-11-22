@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next Stop · Nongnapat Sunontanam</title>
+  <meta name="description" content="A Bangkok rail helper built on a graph database: find a route, pick a fair meeting point for a group, see how far you can go in 30 minutes, or ask the AI chat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="is-ready page-project">
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo">nongnapat<span>.</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <a href="../index.html#work" class="p-back">← All work</a>
+      <div class="project__meta p-meta reveal"><span>2026</span><span>Individual</span></div>
+      <h1 class="p-title reveal">Next Stop</h1>
+      <p class="p-summary reveal">A Bangkok rail helper built on a graph database: find a route, pick a fair meeting point for a group, see how far you can go in 30 minutes, or ask the AI chat.</p>
+      <p class="p-role reveal">Role — Everything — data, backend, frontend</p>
+      <div class="p-links reveal"><a href="https://nextstop-ney.netlify.app" class="btn btn--dark magnetic" target="_blank" rel="noopener">Live demo ↗</a><a href="../assets/work/next-stop/next-stop-report.pdf" class="btn btn--ghost magnetic" target="_blank" rel="noopener">Graph report (PDF) ↗</a><a href="https://github.com/Nongnapatlab/next-stop-bkk" class="btn btn--ghost magnetic" target="_blank" rel="noopener">Code on GitHub ↗</a></div>
+    </section>
+
+    <figure class="p-cover p-cover--yellow reveal">
+      <button class="zoom" data-src="../assets/work/next-stop/a-01.jpg" data-caption="Next Stop" aria-label="Enlarge cover image">
+        <img src="../assets/work/next-stop/a-01.jpg" alt="Next Stop cover" loading="eager">
+      </button>
+    </figure>
+
+    <section class="p-body">
+      <ul class="p-stats reveal"><li><b>190+</b><span>stations across 10 lines</span></li><li><b>460</b><span>station exits</span></li><li><b>560</b><span>nearby places</span></li></ul>
+      <div class="p-sections"><div class="p-section reveal"><h2>Problem</h2><p>Bangkok has many rail lines run by different operators. Most apps show a route, but not which exit to take, where a group should meet, or how far you can get in a set time.</p></div><div class="p-section reveal"><h2>What I built</h2><p>I modelled stations, lines, exits and places as a graph in Neo4j, so questions like “shortest route with fewest transfers” or “a station fair for three people” become graph queries. The web app uses Leaflet for the map and Gemini for a chat that answers using the graph.</p></div><div class="p-section reveal"><h2>Features</h2><p>Route search · group meeting point · reachable-in-X-minutes map · full network view · AI chat · Thai/English · mobile layout.</p></div></div>
+      <div class="tags p-tags reveal"><span>Neo4j</span><span>Cypher</span><span>Gemini</span><span>Leaflet</span><span>Docker</span><span>Nginx</span></div>
+    </section>
+
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">App</h2><span class="reveal">6 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/a-01.jpg" data-caption="Route search" aria-label="Enlarge: Route search"><img src="../assets/work/next-stop/a-01.jpg" alt="Route search" loading="lazy"></button><span>Route search</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/a-02.jpg" data-caption="Meeting point for a group" aria-label="Enlarge: Meeting point for a group"><img src="../assets/work/next-stop/a-02.jpg" alt="Meeting point for a group" loading="lazy"></button><span>Meeting point for a group</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/a-03.jpg" data-caption="Where can I go in 30 minutes?" aria-label="Enlarge: Where can I go in 30 minutes?"><img src="../assets/work/next-stop/a-03.jpg" alt="Where can I go in 30 minutes?" loading="lazy"></button><span>Where can I go in 30 minutes?</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/a-04.jpg" data-caption="Network overview" aria-label="Enlarge: Network overview"><img src="../assets/work/next-stop/a-04.jpg" alt="Network overview" loading="lazy"></button><span>Network overview</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/a-05.jpg" data-caption="AI chat" aria-label="Enlarge: AI chat"><img src="../assets/work/next-stop/a-05.jpg" alt="AI chat" loading="lazy"></button><span>AI chat</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/m-01.jpg" data-caption="Mobile layout" aria-label="Enlarge: Mobile layout"><img src="../assets/work/next-stop/m-01.jpg" alt="Mobile layout" loading="lazy"></button><span>Mobile layout</span></li></ul></section>
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Graph model (report)</h2><span class="reveal">4 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/r-01.jpg" data-caption="Graph data model" aria-label="Enlarge: Graph data model"><img src="../assets/work/next-stop/r-01.jpg" alt="Graph data model" loading="lazy"></button><span>Graph data model</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/r-03.jpg" data-caption="Schema visualisation" aria-label="Enlarge: Schema visualisation"><img src="../assets/work/next-stop/r-03.jpg" alt="Schema visualisation" loading="lazy"></button><span>Schema visualisation</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/r-04.jpg" data-caption="Loading data into Neo4j" aria-label="Enlarge: Loading data into Neo4j"><img src="../assets/work/next-stop/r-04.jpg" alt="Loading data into Neo4j" loading="lazy"></button><span>Loading data into Neo4j</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/next-stop/r-05.jpg" data-caption="The graph in Neo4j Browser" aria-label="Enlarge: The graph in Neo4j Browser"><img src="../assets/work/next-stop/r-05.jpg" alt="The graph in Neo4j Browser" loading="lazy"></button><span>The graph in Neo4j Browser</span></li></ul></section>
+
+    <nav class="p-next" aria-label="Next project">
+      <a href="one-tu.html" class="p-next__link magnetic">
+        <span>Next project</span>
+        <b>ONE DATA for ONE TU →</b>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Nongnapat Sunontanam</span>
+    <a href="../index.html">Back to home ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

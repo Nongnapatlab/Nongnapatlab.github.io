@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NCDs Care Connect · Nongnapat Sunontanam</title>
+  <meta name="description" content="A LINE chatbot that reads a photo of a lab result slip, explains the numbers in plain Thai, and screens for five non-communicable diseases.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body class="is-ready page-project">
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo">nongnapat<span>.</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/><path class="moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <a href="../index.html#work" class="p-back">← All work</a>
+      <div class="project__meta p-meta reveal"><span>2025–2026</span><span>Senior project</span></div>
+      <h1 class="p-title reveal">NCDs Care Connect</h1>
+      <p class="p-summary reveal">A LINE chatbot that reads a photo of a lab result slip, explains the numbers in plain Thai, and screens for five non-communicable diseases.</p>
+      <p class="p-role reveal">Role — System architect &amp; developer</p>
+      <div class="p-links reveal"><a href="../assets/work/ncds/ncds-care-connect-slides.pdf" class="btn btn--dark magnetic" target="_blank" rel="noopener">Slides (PDF) ↗</a></div>
+    </section>
+
+    <figure class="p-cover p-cover--coral reveal">
+      <button class="zoom" data-src="../assets/work/ncds/s-01.jpg" data-caption="NCDs Care Connect" aria-label="Enlarge cover image">
+        <img src="../assets/work/ncds/s-01.jpg" alt="NCDs Care Connect cover" loading="eager">
+      </button>
+    </figure>
+
+    <section class="p-body">
+      <ul class="p-stats reveal"><li><b>8.3% → 100%</b><span>OCR accuracy on 40 mock slips</span></li><li><b>160</b><span>automated tests</span></li><li><b>5</b><span>NCDs screened</span></li></ul>
+      <div class="p-sections"><div class="p-section reveal"><h2>Problem</h2><p>Many people get an annual check-up but can&#x27;t read their own lab results. “FBS 130 mg/dL” means nothing unless someone explains it, so early warning signs get ignored.</p></div><div class="p-section reveal"><h2>What I built</h2><p>Users send a photo of their slip to a LINE OA. Typhoon OCR pulls out the values, a rule engine based on Thai clinical guidelines decides the risk level, and an LLM writes the explanation using only facts retrieved from a small medical knowledge base (BM25). I designed the architecture and wrote most of the backend and tests.</p></div><div class="p-section reveal"><h2>Results</h2><p>OCR field accuracy went from 8.3% to 100% on 40 simulated slips. The rule engine matched all 47 test cases. All testing used simulated data — no real patient records.</p></div></div>
+      <div class="tags p-tags reveal"><span>Flask</span><span>SQLite</span><span>Typhoon OCR / LLM</span><span>RAG (BM25)</span><span>LINE Messaging API</span></div>
+    </section>
+
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Presentation</h2><span class="reveal">11 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-01.jpg" data-caption="Title" aria-label="Enlarge: Title"><img src="../assets/work/ncds/s-01.jpg" alt="Title" loading="lazy"></button><span>Title</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-02.jpg" data-caption="How the system works" aria-label="Enlarge: How the system works"><img src="../assets/work/ncds/s-02.jpg" alt="How the system works" loading="lazy"></button><span>How the system works</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-03.jpg" data-caption="Data preparation pipeline" aria-label="Enlarge: Data preparation pipeline"><img src="../assets/work/ncds/s-03.jpg" alt="Data preparation pipeline" loading="lazy"></button><span>Data preparation pipeline</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-04.jpg" data-caption="Screening criteria for each disease" aria-label="Enlarge: Screening criteria for each disease"><img src="../assets/work/ncds/s-04.jpg" alt="Screening criteria for each disease" loading="lazy"></button><span>Screening criteria for each disease</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-05.jpg" data-caption="Analysis and simulated data" aria-label="Enlarge: Analysis and simulated data"><img src="../assets/work/ncds/s-05.jpg" alt="Analysis and simulated data" loading="lazy"></button><span>Analysis and simulated data</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-06.jpg" data-caption="OCR example on a mock lab slip" aria-label="Enlarge: OCR example on a mock lab slip"><img src="../assets/work/ncds/s-06.jpg" alt="OCR example on a mock lab slip" loading="lazy"></button><span>OCR example on a mock lab slip</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-07.jpg" data-caption="Design principles" aria-label="Enlarge: Design principles"><img src="../assets/work/ncds/s-07.jpg" alt="Design principles" loading="lazy"></button><span>Design principles</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-08.jpg" data-caption="What the user sees" aria-label="Enlarge: What the user sees"><img src="../assets/work/ncds/s-08.jpg" alt="What the user sees" loading="lazy"></button><span>What the user sees</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-09.jpg" data-caption="Chatbot screens" aria-label="Enlarge: Chatbot screens"><img src="../assets/work/ncds/s-09.jpg" alt="Chatbot screens" loading="lazy"></button><span>Chatbot screens</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-10.jpg" data-caption="EDA" aria-label="Enlarge: EDA"><img src="../assets/work/ncds/s-10.jpg" alt="EDA" loading="lazy"></button><span>EDA</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/s-11.jpg" data-caption="9-week plan" aria-label="Enlarge: 9-week plan"><img src="../assets/work/ncds/s-11.jpg" alt="9-week plan" loading="lazy"></button><span>9-week plan</span></li></ul></section>
+    <section class="p-gallery"><div class="p-gallery__head"><h2 class="reveal">Infographics</h2><span class="reveal">4 images · click to enlarge</span></div><ul class="gallery"><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/i-01.jpg" data-caption="Public infographic" aria-label="Enlarge: Public infographic"><img src="../assets/work/ncds/i-01.jpg" alt="Public infographic" loading="lazy"></button><span>Public infographic</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/i-02.jpg" data-caption="LINE chatbot overview" aria-label="Enlarge: LINE chatbot overview"><img src="../assets/work/ncds/i-02.jpg" alt="LINE chatbot overview" loading="lazy"></button><span>LINE chatbot overview</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/i-03.jpg" data-caption="System innovation summary" aria-label="Enlarge: System innovation summary"><img src="../assets/work/ncds/i-03.jpg" alt="System innovation summary" loading="lazy"></button><span>System innovation summary</span></li><li class="reveal"><button class="zoom" data-src="../assets/work/ncds/i-04.jpg" data-caption="AI screening flow" aria-label="Enlarge: AI screening flow"><img src="../assets/work/ncds/i-04.jpg" alt="AI screening flow" loading="lazy"></button><span>AI screening flow</span></li></ul></section>
+
+    <nav class="p-next" aria-label="Next project">
+      <a href="dropout.html" class="p-next__link magnetic">
+        <span>Next project</span>
+        <b>Student Dropout Prediction →</b>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Nongnapat Sunontanam</span>
+    <a href="../index.html">Back to home ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>
