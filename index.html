@@ -11,6 +11,8 @@
   <link rel="stylesheet" href="style.css">
   <script>
     try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    // play the intro only on the first visit of a session, never when coming back from a project page
+    try { if (location.hash || sessionStorage.getItem('introSeen')) document.documentElement.classList.add('no-intro'); sessionStorage.setItem('introSeen', '1'); } catch (e) {}
   </script>
 </head>
 <body>

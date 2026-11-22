@@ -15,7 +15,7 @@ function finishLoading() {
 
 if (!loader) {
   // project pages have no intro loader
-} else if (reduceMotion) {
+} else if (reduceMotion || root.classList.contains('no-intro')) {
   loader.remove();
   document.body.classList.add('is-ready');
 } else {

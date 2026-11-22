@@ -34,10 +34,6 @@ PROJECTS = [
                 ("s-08.jpg", "What the user sees"), ("s-09.jpg", "Chatbot screens"), ("s-10.jpg", "EDA"),
                 ("s-11.jpg", "9-week plan"),
             ]),
-            ("Infographics", [
-                ("i-01.jpg", "Public infographic"), ("i-02.jpg", "LINE chatbot overview"),
-                ("i-03.jpg", "System innovation summary"), ("i-04.jpg", "AI screening flow"),
-            ]),
         ],
     },
     {
