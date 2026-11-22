@@ -525,23 +525,28 @@ section[id] { scroll-margin-top: 90px; }
 .no-intro .loader { display: none; }
 
 /* ---------- print / save as PDF ---------- */
-@page { size: A4; margin: 12mm 10mm; }
+@page { size: 1280px 1810px; margin: 40px 0; }
 @media print {
   :root, :root[data-theme="dark"] {
     --bg: #FFF7EC; --bg-tint: #FCEBD8; --ink: #1C1A22; --muted: #5E5A66; --line: rgba(28, 26, 34, .14);
   }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  body { font-size: 14px; }
   .loader, .cursor, .nav, .theme-toggle, .marquee, .lightbox { display: none !important; }
   .reveal { opacity: 1 !important; translate: none !important; }
   .hero__title .line > span { transform: none !important; }
   .hl::after { transform: scaleX(1) !important; }
   .photo-card { opacity: 1 !important; transform: rotate(2deg) !important; }
-  .rotator b { display: none; }
-  .rotator b.is-on, .rotator b:first-child { display: inline-block; opacity: 1; transform: rotate(-2deg); }
-  .rotator b.is-on ~ b { display: none; }
-  .hero { min-height: 0 !important; padding-top: 24px !important; }
-  .project, .mini, .job, .award, .p-stats, .gallery figure, figure { break-inside: avoid; }
+  .rotator b { display: none !important; }
+  .rotator b:first-child { display: inline-block !important; opacity: 1; transform: rotate(-2deg); }
+  .hero { min-height: 0 !important; padding-top: 24px !important; grid-template-columns: 1.15fr .85fr !important; }
+  .projects, .skills { grid-template-columns: repeat(2, 1fr) !important; }
+  .more-work { grid-template-columns: repeat(4, 1fr) !important; }
+  .awards { grid-template-columns: repeat(4, 1fr) !important; }
+  .job { grid-template-columns: 200px 1fr !important; gap: 32px !important; }
+  .stats { grid-template-columns: 1fr 1fr !important; }
+  .p-sections { grid-template-columns: 1fr 1fr !important; }
+  .p-stats { grid-template-columns: repeat(3, 1fr) !important; }
+  .hero, .hero__visual, .project, .mini, .job, .award, .p-stats, .gallery figure, figure { break-inside: avoid; }
   .section__head, h2, h3 { break-after: avoid; }
 }
