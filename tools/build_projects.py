@@ -18,7 +18,7 @@ PROJECTS = [
         "role": "System architect & developer",
         "cover": "s-01.jpg",
         "summary": "A LINE chatbot that reads a photo of a lab result slip, explains the numbers in plain Thai, and screens for five non-communicable diseases.",
-        "stats": [("8.3% → 100%", "OCR accuracy on 40 mock slips"), ("160", "automated tests"), ("5", "NCDs screened")],
+        "stats": [("8.3% → 100%", "OCR accuracy on 40 mock slips"), ("261", "automated tests"), ("5", "NCDs screened")],
         "tags": ["Flask", "SQLite", "Typhoon OCR / LLM", "RAG (BM25)", "LINE Messaging API"],
         "sections": [
             ("Problem", "Many people get an annual check-up but can't read their own lab results. “FBS 130 mg/dL” means nothing unless someone explains it, so early warning signs get ignored."),
@@ -33,6 +33,96 @@ PROJECTS = [
                 ("s-06.jpg", "OCR example on a mock lab slip"), ("s-07.jpg", "Design principles"),
                 ("s-08.jpg", "What the user sees"), ("s-09.jpg", "Chatbot screens"), ("s-10.jpg", "EDA"),
                 ("s-11.jpg", "9-week plan"),
+            ]),
+        ],
+    },
+    {
+        "slug": "next-stop",
+        "title": "Next Stop",
+        "color": "yellow",
+        "year": "2026",
+        "kind": "Individual",
+        "role": "Everything — data, backend, frontend",
+        "cover": "a-01.jpg",
+        "summary": "A Bangkok rail helper built on a graph database: find a route, pick a fair meeting point for a group, see how far you can go in 30 minutes, or ask the AI chat.",
+        "stats": [("190+", "stations across 10 lines"), ("460", "station exits"), ("560", "nearby places")],
+        "tags": ["Neo4j", "Cypher", "Gemini", "Leaflet", "Docker", "Nginx"],
+        "sections": [
+            ("Problem", "Bangkok has many rail lines run by different operators. Most apps show a route, but not which exit to take, where a group should meet, or how far you can get in a set time."),
+            ("What I built", "I modelled stations, lines, exits and places as a graph in Neo4j, so questions like “shortest route with fewest transfers” or “a station fair for three people” become graph queries. The web app uses Leaflet for the map and Gemini for a chat that answers using the graph."),
+            ("Features", "Route search · group meeting point · reachable-in-X-minutes map · full network view · AI chat · Thai/English · mobile layout."),
+        ],
+        "links": [("Live demo", "https://nextstop-ney.netlify.app"), ("Graph report (PDF)", "next-stop-report.pdf")],
+        "galleries": [
+            ("App", [
+                ("a-01.jpg", "Route search"), ("a-02.jpg", "Meeting point for a group"),
+                ("a-03.jpg", "Where can I go in 30 minutes?"), ("a-04.jpg", "Network overview"),
+                ("a-05.jpg", "AI chat"), ("m-01.jpg", "Mobile layout"),
+            ]),
+        ],
+    },
+    {
+        "slug": "million-hair",
+        "title": "Million Hair Studio",
+        "color": "lilac",
+        "year": "2026",
+        "kind": "DX course project · Team of 2",
+        "role": "",
+        "cover": "s-01.jpg",
+        "summary": "A LINE booking system for a hair salon: customers book in five steps inside LINE, and the shop gets a back office with stylist schedules, payment-slip checks and reports. The salon is fictional and the business numbers are case-study assumptions.",
+        "stats": [("24/7", "self-service booking in LINE"), ("5 steps", "service → stylist → time → details → deposit"), ("120 days", "simulated data for the analytics tab")],
+        "tags": ["LINE LIFF", "Google Apps Script", "Google Sheets", "Flex Message", "PromptPay QR"],
+        "sections": [
+            ("Problem", "The salon took bookings by chat and phone and wrote them in a notebook — no deposit, no reminders. About 10% of customers didn't show up, and the admin spent around 8 minutes on each booking."),
+            ("What we built", "A LIFF app where customers pick a service, stylist and time, pay a deposit by PromptPay QR, and manage their own appointments. The back office shows each stylist's schedule, checks slips, adds walk-ins and exports reports. Everything runs on Google Apps Script and Sheets, so there's no server cost."),
+            ("Data part", "From 120 days of simulated bookings, the analytics tab estimates real service times and no-show risk, then suggests booking slot lengths and deposit sizes. Pressing “apply” updates the booking system right away."),
+        ],
+        "links": [("Live demo", "https://nongnapatlab.github.io/million-hair-queue/"), ("Case study (PDF)", "million-hair-case-study.pdf")],
+        "galleries": [
+            ("Case study", [
+                ("s-01.jpg", "Title"), ("s-02.jpg", "The salon"), ("s-03.jpg", "How it worked before"),
+                ("s-04.jpg", "Cost of no-shows"), ("s-06.jpg", "Goals and KPIs"), ("s-08.jpg", "From “Book now” to the shop report"),
+                ("s-09.jpg", "Three layers, all free tools"), ("s-10.jpg", "How the pieces connect"),
+                ("s-11.jpg", "Booking in 5 steps"), ("s-12.jpg", "Lookbook before booking"), ("s-13.jpg", "New smart features"),
+                ("s-14.jpg", "Learning real service times from data"), ("s-15.jpg", "Deposit by customer risk"),
+                ("s-17.jpg", "Revenue and monthly cost"), ("s-19.jpg", "Payback estimate"), ("s-21.jpg", "Roadmap"), ("s-24.jpg", "Summary"),
+            ]),
+            ("Brand & LINE", [
+                ("i-01.jpg", "Poster with “Book on LINE” QR"), ("i-02.jpg", "LINE OA screens"), ("i-03.jpg", "Rich menu"),
+            ]),
+        ],
+    },
+    {
+        "slug": "one-tu",
+        "title": "ONE DATA for ONE TU",
+        "color": "lilac",
+        "year": "2024–2026",
+        "kind": "University project · In progress",
+        "role": "Starter kit & integration",
+        "cover": "k-01.jpg",
+        "summary": "One data dashboard for Thammasat University. The 2024 phase was a Looker Studio dashboard. Since 2026 I have been building a starter kit so five domain teams can publish dashboards that look and work the same, then merging them into one website.",
+        "stats": [("5", "domain teams on one kit"), ("100", "charts across 3 merged domains"), ("10+", "KPIs in the 2024 dashboard")],
+        "tags": ["Python", "JavaScript", "JSON config", "Vercel", "Looker Studio", "Data dictionary"],
+        "sections": [
+            ("Problem", "University data sat in different offices and formats, so the same KPI could come out differently depending on who calculated it."),
+            ("2024 — first dashboard", "We gathered award and survey data, defined each KPI in a shared data dictionary, and built a Looker Studio dashboard: 10+ KPIs, 1,042 award records and 2,109 survey responses, plus a guide on how to read each chart."),
+            ("2026 — now: one kit for every team", "Each domain team used to build its own page, so pages looked and behaved differently. I wrote a starter kit: shared dashboard code and styles, one JSON config per domain, scripts that check the data and config, a step-by-step manual, and an AI prompt that helps turn Excel files into JSON. Teams only write data and config, no web code."),
+            ("How it comes together", "A merge script unpacks each team's zip, upgrades old kit files, runs every check and builds one site with a landing page. Every chart is labelled as real or simulated data. The site is shared only inside the project while the real data is reviewed."),
+        ],
+        "links": [("Dashboard slides (PDF)", "one-tu-dashboard.pdf"), ("User guide & KPI dictionary (PDF)", "one-tu-user-guide.pdf")],
+        "galleries": [
+            ("2026 — starter kit (simulated data)", [
+                ("k-01.jpg", "Topic picker and dashboard built from the kit"),
+            ]),
+            ("2024 — Looker Studio dashboard", [
+                ("s-01.jpg", "Title"), ("s-02.jpg", "Project overview"), ("s-03.jpg", "Landing page"),
+                ("s-04.jpg", "Awards dashboard"), ("s-05.jpg", "Student satisfaction dashboard"),
+                ("s-06.jpg", "KPI — student satisfaction"), ("s-08.jpg", "KPI — graduate attributes"),
+                ("s-09.jpg", "KPI — student awards"), ("s-13.jpg", "KPI — staff publications"),
+                ("s-16.jpg", "KPI — academic"), ("s-19.jpg", "KPI — enrolment"),
+            ]),
+            ("User guide", [
+                ("g-01.jpg", "Cover"), ("g-05.jpg", "Access channels"), ("g-06.jpg", "Dashboard layout"), ("g-09.jpg", "KPI dictionary page"),
             ]),
         ],
     },
@@ -64,96 +154,6 @@ PROJECTS = [
                 ("s-19.jpg", "Student input form"), ("s-20.jpg", "Individual risk report"),
                 ("s-22.jpg", "Teacher portal"), ("s-23.jpg", "Risk list (mock data)"),
                 ("s-24.jpg", "Student detail popup"), ("s-26.jpg", "FastAPI endpoints"), ("s-27.jpg", "Running in Docker"),
-            ]),
-        ],
-    },
-    {
-        "slug": "next-stop",
-        "title": "Next Stop",
-        "color": "yellow",
-        "year": "2026",
-        "kind": "Individual",
-        "role": "Everything — data, backend, frontend",
-        "cover": "a-01.jpg",
-        "summary": "A Bangkok rail helper built on a graph database: find a route, pick a fair meeting point for a group, see how far you can go in 30 minutes, or ask the AI chat.",
-        "stats": [("190+", "stations across 10 lines"), ("460", "station exits"), ("560", "nearby places")],
-        "tags": ["Neo4j", "Cypher", "Gemini", "Leaflet", "Docker", "Nginx"],
-        "sections": [
-            ("Problem", "Bangkok has many rail lines run by different operators. Most apps show a route, but not which exit to take, where a group should meet, or how far you can get in a set time."),
-            ("What I built", "I modelled stations, lines, exits and places as a graph in Neo4j, so questions like “shortest route with fewest transfers” or “a station fair for three people” become graph queries. The web app uses Leaflet for the map and Gemini for a chat that answers using the graph."),
-            ("Features", "Route search · group meeting point · reachable-in-X-minutes map · full network view · AI chat · Thai/English · mobile layout."),
-        ],
-        "links": [("Live demo", "https://nextstop-ney.netlify.app"), ("Graph report (PDF)", "next-stop-report.pdf"), ("Code on GitHub", "https://github.com/Nongnapatlab/next-stop-bkk")],
-        "galleries": [
-            ("App", [
-                ("a-01.jpg", "Route search"), ("a-02.jpg", "Meeting point for a group"),
-                ("a-03.jpg", "Where can I go in 30 minutes?"), ("a-04.jpg", "Network overview"),
-                ("a-05.jpg", "AI chat"), ("m-01.jpg", "Mobile layout"),
-            ]),
-            ("Graph model (report)", [
-                ("r-01.jpg", "Graph data model"), ("r-03.jpg", "Schema visualisation"),
-                ("r-04.jpg", "Loading data into Neo4j"), ("r-05.jpg", "The graph in Neo4j Browser"),
-            ]),
-        ],
-    },
-    {
-        "slug": "one-tu",
-        "title": "ONE DATA for ONE TU",
-        "color": "lilac",
-        "year": "2024",
-        "kind": "University project",
-        "role": "Team member",
-        "cover": "s-01.jpg",
-        "summary": "One dashboard for Thammasat University data — student awards, satisfaction surveys and staff KPIs — with a user guide and KPI dictionary.",
-        "stats": [("10+", "KPIs"), ("1,042", "award records"), ("2,109", "survey responses")],
-        "tags": ["Looker Studio", "Dashboard design", "Data dictionary"],
-        "sections": [
-            ("Problem", "University data sat in different offices and formats, so the same KPI could come out differently depending on who calculated it."),
-            ("What we did", "We gathered award and survey data, defined each KPI in a shared data dictionary, and built a Looker Studio dashboard with student, staff and academic views."),
-            ("Results", "10+ KPIs on one dashboard, covering 1,042 award records and 2,109 survey responses, plus a guide explaining how to read and filter each chart."),
-        ],
-        "links": [("Dashboard slides (PDF)", "one-tu-dashboard.pdf"), ("User guide & KPI dictionary (PDF)", "one-tu-user-guide.pdf")],
-        "galleries": [
-            ("Dashboard", [
-                ("s-01.jpg", "Title"), ("s-02.jpg", "Project overview"), ("s-03.jpg", "Landing page"),
-                ("s-04.jpg", "Awards dashboard"), ("s-05.jpg", "Student satisfaction dashboard"),
-                ("s-06.jpg", "KPI — student satisfaction"), ("s-08.jpg", "KPI — graduate attributes"),
-                ("s-09.jpg", "KPI — student awards"), ("s-13.jpg", "KPI — staff publications"),
-                ("s-16.jpg", "KPI — academic"), ("s-19.jpg", "KPI — enrolment"),
-            ]),
-            ("User guide", [
-                ("g-01.jpg", "Cover"), ("g-05.jpg", "Access channels"), ("g-06.jpg", "Dashboard layout"), ("g-09.jpg", "KPI dictionary page"),
-            ]),
-        ],
-    },
-    {
-        "slug": "million-hair",
-        "title": "Million Hair Studio",
-        "color": "lilac",
-        "year": "2026",
-        "kind": "DX course project · Team of 2",
-        "role": "",
-        "cover": "s-01.jpg",
-        "summary": "A LINE booking system for a hair salon: customers book in five steps inside LINE, and the shop gets a back office with stylist schedules, payment-slip checks and reports. The salon is fictional and the business numbers are case-study assumptions.",
-        "stats": [("24/7", "self-service booking in LINE"), ("5 steps", "service → stylist → time → details → deposit"), ("120 days", "simulated data for the analytics tab")],
-        "tags": ["LINE LIFF", "Google Apps Script", "Google Sheets", "Flex Message", "PromptPay QR"],
-        "sections": [
-            ("Problem", "The salon took bookings by chat and phone and wrote them in a notebook — no deposit, no reminders. About 10% of customers didn't show up, and the admin spent around 8 minutes on each booking."),
-            ("What we built", "A LIFF app where customers pick a service, stylist and time, pay a deposit by PromptPay QR, and manage their own appointments. The back office shows each stylist's schedule, checks slips, adds walk-ins and exports reports. Everything runs on Google Apps Script and Sheets, so there's no server cost."),
-            ("Data part", "From 120 days of simulated bookings, the analytics tab estimates real service times and no-show risk, then suggests booking slot lengths and deposit sizes. Pressing “apply” updates the booking system right away."),
-        ],
-        "links": [("Live demo", "https://nongnapatlab.github.io/million-hair-queue/"), ("Case study (PDF)", "million-hair-case-study.pdf"), ("Code on GitHub", "https://github.com/Nongnapatlab/million-hair-queue")],
-        "galleries": [
-            ("Case study", [
-                ("s-01.jpg", "Title"), ("s-02.jpg", "The salon"), ("s-03.jpg", "How it worked before"),
-                ("s-04.jpg", "Cost of no-shows"), ("s-06.jpg", "Goals and KPIs"), ("s-08.jpg", "From “Book now” to the shop report"),
-                ("s-09.jpg", "Three layers, all free tools"), ("s-10.jpg", "How the pieces connect"),
-                ("s-11.jpg", "Booking in 5 steps"), ("s-12.jpg", "Lookbook before booking"), ("s-13.jpg", "New smart features"),
-                ("s-14.jpg", "Learning real service times from data"), ("s-15.jpg", "Deposit by customer risk"),
-                ("s-17.jpg", "Revenue and monthly cost"), ("s-19.jpg", "Payback estimate"), ("s-21.jpg", "Roadmap"), ("s-24.jpg", "Summary"),
-            ]),
-            ("Brand & LINE", [
-                ("i-01.jpg", "Poster with “Book on LINE” QR"), ("i-02.jpg", "LINE OA screens"), ("i-03.jpg", "Rich menu"),
             ]),
         ],
     },
@@ -311,6 +311,7 @@ PAGE = """<!doctype html>
     <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
   </div>
 
+  <script src="../i18n.js"></script>
   <script src="../script.js"></script>
 </body>
 </html>

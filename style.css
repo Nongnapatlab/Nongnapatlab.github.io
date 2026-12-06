@@ -550,3 +550,16 @@ section[id] { scroll-margin-top: 90px; }
   .hero, .hero__visual, .project, .mini, .job, .award, .p-stats, .gallery figure, figure { break-inside: avoid; }
   .section__head, h2, h3 { break-after: avoid; }
 }
+
+/* ---------- language toggle (TH/EN) ---------- */
+.lang-toggle {
+  height: 40px; min-width: 40px; padding: 0 12px; border-radius: 999px;
+  border: 1px solid var(--line); background: transparent; color: var(--ink);
+  font: 600 13px/1 var(--body); letter-spacing: .04em; cursor: pointer;
+  margin-right: -14px; transition: background .25s, color .25s;
+}
+.lang-toggle:hover { background: var(--ink); color: var(--bg); }
+:root[lang="th"] h1, :root[lang="th"] h2, :root[lang="th"] h3 { line-height: 1.3; letter-spacing: 0; }
+:root[lang="th"] body { line-height: 1.75; }
+:root[lang="th"] .hero__title { letter-spacing: 0; }
+:root[lang="th"] .hero__title .line { padding-bottom: .16em; }
