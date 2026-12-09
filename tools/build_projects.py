@@ -28,9 +28,11 @@ PROJECTS = [
         "links": [("Slides (PDF)", "ncds-care-connect-slides.pdf")],
         "galleries": [
             ("Presentation", [
-                ("s-01.jpg", "Title"), ("ikea-1.jpg", "Why → How → Result"), ("s-02.jpg", "How the system works"),
+                ("s-01.jpg", "Title"), ("s-02.jpg", "How the system works"), ("s-03.jpg", "Data preparation pipeline"),
+                ("s-04.jpg", "Screening criteria for each disease"), ("s-05.jpg", "Analysis and simulated data"),
                 ("s-06.jpg", "OCR example on a mock lab slip"), ("s-07.jpg", "Design principles"),
-                ("s-08.jpg", "What the user sees"), ("s-09.jpg", "Chatbot screens"), ("ikea-2.jpg", "Value · at IKEA (Microsoft 365)"),
+                ("s-08.jpg", "What the user sees"), ("s-09.jpg", "Chatbot screens"), ("s-10.jpg", "EDA"),
+                ("s-11.jpg", "9-week plan"),
             ]),
         ],
     },
@@ -53,8 +55,9 @@ PROJECTS = [
         "links": [("Live demo", "http://localhost:8090/"), ("Graph report (PDF)", "next-stop-report.pdf")],
         "galleries": [
             ("App", [
-                ("a-01.jpg", "Route search"), ("ikea-1.jpg", "Why → How → Result"), ("a-02.jpg", "Meeting point for a group"),
-                ("a-03.jpg", "Where can I go in 30 minutes?"), ("a-05.jpg", "AI chat"), ("ikea-2.jpg", "Value · at IKEA (Microsoft 365)"),
+                ("a-01.jpg", "Route search"), ("a-02.jpg", "Meeting point for a group"),
+                ("a-03.jpg", "Where can I go in 30 minutes?"), ("a-04.jpg", "Network overview"),
+                ("a-05.jpg", "AI chat"), ("m-01.jpg", "Mobile layout"),
             ]),
         ],
     },
@@ -78,9 +81,11 @@ PROJECTS = [
         "galleries": [
             ("Case study", [
                 ("s-01.jpg", "Title"), ("s-02.jpg", "The salon"), ("s-03.jpg", "How it worked before"),
-                ("s-04.jpg", "Cost of no-shows"), ("ikea-1.jpg", "Why → How → Result"), ("s-08.jpg", "From “Book now” to the shop report"),
-                ("s-11.jpg", "Booking in 5 steps"), ("s-14.jpg", "Learning real service times from data"),
-                ("s-15.jpg", "Deposit by customer risk"), ("ikea-2.jpg", "Value · at IKEA (Microsoft 365)"),
+                ("s-04.jpg", "Cost of no-shows"), ("s-06.jpg", "Goals and KPIs"), ("s-08.jpg", "From “Book now” to the shop report"),
+                ("s-09.jpg", "Three layers, all free tools"), ("s-10.jpg", "How the pieces connect"),
+                ("s-11.jpg", "Booking in 5 steps"), ("s-12.jpg", "Lookbook before booking"), ("s-13.jpg", "New smart features"),
+                ("s-14.jpg", "Learning real service times from data"), ("s-15.jpg", "Deposit by customer risk"),
+                ("s-17.jpg", "Revenue and monthly cost"), ("s-19.jpg", "Payback estimate"), ("s-21.jpg", "Roadmap"), ("s-24.jpg", "Summary"),
             ]),
             ("Brand & LINE", [
                 ("i-01.jpg", "Poster with “Book on LINE” QR"), ("i-02.jpg", "LINE OA screens"), ("i-03.jpg", "Rich menu"),
