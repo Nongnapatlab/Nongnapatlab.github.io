@@ -52,7 +52,7 @@ PROJECTS = [
             ("What I built", "I modelled stations, lines, exits and places as a graph in Neo4j, so questions like “shortest route with fewest transfers” or “a station fair for three people” become graph queries. The web app uses Leaflet for the map and Gemini for a chat that answers using the graph."),
             ("Features", "Route search · group meeting point · reachable-in-X-minutes map · full network view · AI chat · Thai/English · mobile layout."),
         ],
-        "links": [("Live demo", "http://localhost:8090/"), ("Graph report (PDF)", "next-stop-report.pdf")],
+        "links": [("Live demo", "https://nextstop-ney.netlify.app"), ("Graph report (PDF)", "next-stop-report.pdf")],
         "galleries": [
             ("App", [
                 ("a-01.jpg", "Route search"), ("a-02.jpg", "Meeting point for a group"),
